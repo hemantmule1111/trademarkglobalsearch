@@ -1,0 +1,26 @@
+# Example nginx server block (use instead of .htaccess if your server runs nginx + PHP-FPM)
+server {
+    listen 80;
+    server_name www.trademarkglobalsearch.com trademarkglobalsearch.com;
+    root /var/www/tmsg;          # the folder you uploaded "deploy" into
+    index index.php;
+
+    location ~ ^/(data|tools)/ { deny all; }
+    location ~ ^/(config|config\.sample)\.php$ { deny all; }
+    location = /api/_lib.php { deny all; }
+    location = /app.html { deny all; }
+    location ~ ^/uploads/.*\.(php|phtml|phar)$ { deny all; }
+
+    location = /sitemap.xml { rewrite ^ /sitemap.php last; }
+
+    location /assets/ { expires 1y; add_header Cache-Control "public, immutable"; try_files $uri =404; }
+
+    location / { try_files $uri /index.php$is_args$args; }
+
+    location ~ \.php$ {
+        try_files $uri =404;
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass unix:/run/php/php8.2-fpm.sock;   # adjust to your PHP-FPM socket
+    }
+}
