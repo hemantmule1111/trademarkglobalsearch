@@ -1,0 +1,22 @@
+# Source-only repository. Everything is ignored except the folders listed below.
+/*
+!/.gitignore
+!/DEPLOY.md
+!/frontend/
+!/backend/
+!/backend-iis/
+!/tools/
+!/upload/
+
+# Dependencies and build output (rebuild with: cd frontend && npm install && npm run build)
+node_modules/
+/frontend/dist/
+
+# Secrets and server-only data: never commit
+/backend/config.php
+/backend-iis/app-config.config
+/backend/data/content.json
+/backend/data/*.config
+/backend/data/inquiries*
+/backend/data/ratelimit*
+*.log

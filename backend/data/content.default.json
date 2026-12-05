@@ -1,0 +1,1447 @@
+{
+  "settings": {
+    "siteName": "Trademark Global Search, LLC",
+    "shortName": "TMSG",
+    "tagline": "Comprehensive Global IP Services",
+    "subTagline": "We provide comprehensive trademark and brand protection services, coordinating with qualified local counsel where required.",
+    "description": "Established in 2016 and based in Greenwich, Connecticut, USA, Trademark Global Search, LLC (TMSG) specializes in international trademark protection, brand protection and IP portfolio management. We work with local counsel and IP professionals worldwide to provide practical, efficient and cost-effective support tailored to our clients’ business objectives.",
+    "contactName": "Tao Wang",
+    "phone": "+1 917-720-5598",
+    "email": "support@trademarkglobalsearch.com",
+    "address": "137 E Elm Street, Greenwich, CT 06830, USA",
+    "logo": "uploads/img/20201208151902.png",
+    "heroTitle": "Global Trademark and Brand Protection Services",
+    "heroText": "From international trademark strategy, clearance, and registration to portfolio management, dispute resolution, and online enforcement, we provide a single point of contact and coordinate with local counsel and IP partners as needed.",
+    "banners": [
+      "uploads/img/20201106090633.jpg",
+      "uploads/img/20201106090613.jpg",
+      "uploads/img/20201106090253.png"
+    ],
+    "hq": {
+      "label": "HQ · Greenwich, CT",
+      "coords": [
+        -73.62,
+        41.03
+      ],
+      "label_zh": "总部 · 康涅狄格州格林威治"
+    },
+    "stats": [
+      {
+        "value": "2016",
+        "value_zh": "2016年",
+        "label": "Established",
+        "label_zh": "成立"
+      },
+      {
+        "value": "18+",
+        "value_zh": "18年以上",
+        "label": "Years of founder experience",
+        "label_zh": "创始人从业经验"
+      },
+      {
+        "value": "15,000+",
+        "value_zh": "15,000余件",
+        "label": "Overseas trademark matters handled by our founder",
+        "label_zh": "创始人累计处理海外商标事务"
+      },
+      {
+        "value": "1,000+",
+        "value_zh": "1,000余件",
+        "label": "Overseas trademark dispute cases handled by our founder",
+        "label_zh": "创始人累计处理海外商标争议案件"
+      },
+      {
+        "value": "400+",
+        "value_zh": "400余家",
+        "label": "Global partner law firms and IP agencies",
+        "label_zh": "全球合作律所及知识产权代理机构"
+      }
+    ],
+    "tagline_zh": "全球一站式知识产权服务",
+    "subTagline_zh": "我们提供全面的商标及品牌保护服务，并根据需要协调各司法辖区具备相应资质的当地律师提供专业支持。",
+    "description_zh": "品牌环球检索有限责任公司（TMSG）成立于2016年，位于美国康涅狄格州格林威治，专注于国际商标保护、品牌保护及知识产权资产管理。我们依托全球当地律师及知识产权专业合作网络，为客户提供符合其商业目标的务实、高效且具有成本优势的服务。",
+    "heroTitle_zh": "全球商标与品牌保护服务",
+    "siteName_zh": "品牌环球检索有限责任公司",
+    "heroEmphasis": "Brand Protection",
+    "heroEmphasis_zh": "品牌保护",
+    "heroText_zh": "从全球商标布局、检索和注册到资产管理、争议解决及网络维权，我们为客户提供统一的服务窗口，并根据需要协调当地律师及知识产权合作伙伴。",
+    "contactName_zh": "汪涛",
+    "emailDirect": "tao.wang@trademarkglobalsearch.com",
+    "quoteNote": "Our quote lists professional fees, applicable official fees and known third-party costs. We confirm any additional scope and fees with you before proceeding.",
+    "quoteNote_zh": "报价列明专业服务费、适用官费及已知第三方费用。新增工作范围和费用将在开展前与您确认。",
+    "legalNote": "Website information is general in nature and does not constitute legal advice. Where required, legal advice and representation are provided by qualified counsel in the relevant jurisdiction.",
+    "legalNote_zh": "网站信息仅供一般参考，不构成法律意见。需要时，由相关司法辖区具备执业资格的律师提供法律意见及代理服务。",
+    "showStats": true,
+    "clientNeeds": [
+      {
+        "label": "Where should we file first?",
+        "label_zh": "应优先在哪些国家申请商标？",
+        "to": "/services/global-trademark-consultancy"
+      },
+      {
+        "label": "Can we use and register our brand in the U.S.?",
+        "label_zh": "我们的品牌能否在美国使用和注册？",
+        "to": "/services/us-trademark-availability-search"
+      },
+      {
+        "label": "How do we manage existing trademarks?",
+        "label_zh": "如何管理现有全球商标资产？",
+        "to": "/services?cat=portfolio"
+      },
+      {
+        "label": "What if we receive a refusal or opposition?",
+        "label_zh": "收到驳回或异议通知怎么办？",
+        "to": "/services?cat=disputes"
+      },
+      {
+        "label": "How do we address counterfeit listings or impersonation?",
+        "label_zh": "如何处理仿冒商品、账号或应用？",
+        "to": "/services/online-brand-monitoring-and-enforcement"
+      }
+    ],
+    "searchIndexing": false,
+    "showNamedAwards": true,
+    "privacyNote": "We use the details you submit in this form (name, contact details, company, service of interest and message), together with your IP address for spam prevention, only to respond to your inquiry. Submissions are stored in our website’s inquiry system and sent to our team at support@trademarkglobalsearch.com.",
+    "privacyNote_zh": "您通过本表单提交的信息（姓名、联系方式、公司、咨询服务及留言）以及用于防范垃圾信息的IP地址，仅用于回复您的咨询。提交内容将保存在本网站的咨询管理系统中，并发送至我们的团队邮箱 support@trademarkglobalsearch.com。"
+  },
+  "categories": [
+    {
+      "key": "strategy",
+      "label": "Global Trademark Strategy & Registration",
+      "label_zh": "全球商标布局与注册"
+    },
+    {
+      "key": "search",
+      "label": "Trademark Search & Risk Assessment",
+      "label_zh": "商标检索与风险评估"
+    },
+    {
+      "key": "disputes",
+      "label": "Trademark Disputes & Litigation",
+      "label_zh": "商标争议解决与诉讼"
+    },
+    {
+      "key": "portfolio",
+      "label": "Trademark Portfolio Management",
+      "label_zh": "商标资产管理"
+    },
+    {
+      "key": "enforcement",
+      "label": "Brand Monitoring & Enforcement",
+      "label_zh": "品牌监测与维权"
+    },
+    {
+      "key": "copyright",
+      "label": "Copyright & Other IP Services",
+      "label_zh": "版权及其他知识产权服务"
+    }
+  ],
+  "pages": {
+    "about": {
+      "title": "TMSG Profile",
+      "body": "<p>Trademark Global Search, LLC was organized in Wyoming on March 6, 2016 and is based in Greenwich, Connecticut, USA.</p>",
+      "title_zh": "TMSG 简介",
+      "body_zh": "<p>品牌环球检索有限责任公司于2016年3月6日在美国怀俄明州设立，位于美国康涅狄格州格林威治。</p>",
+      "awards": {
+        "title": "Awards & Recognition",
+        "title_zh": "荣誉与认可",
+        "generic": {
+          "title": "Recognition for trademark and IP services",
+          "title_zh": "商标及知识产权服务荣誉"
+        },
+        "groups": [
+          {
+            "key": "company",
+            "title": "Company recognition",
+            "title_zh": "公司荣誉",
+            "items": [
+              {
+                "title": "Outstanding Trademark Partner — Kuaishou",
+                "title_zh": "快手优秀商标合作伙伴",
+                "text": "2021 — TMSG received the Outstanding Trademark Partner award from Kuaishou.",
+                "text_zh": "2021年度，品牌环球检索荣获快手授予的“优秀商标合作伙伴”奖项。",
+                "image": "api/award.php?f=04-kuaishou.jpg",
+                "imageAlt": "Kuaishou Outstanding Trademark Partner award plaque presented to Trademark Global Search, LLC",
+                "imageAlt_zh": "快手授予品牌环球检索有限责任公司的优秀商标合作伙伴奖牌"
+              },
+              {
+                "title": "Outstanding IP Service Provider — Kingsoft Cloud",
+                "title_zh": "金山云卓越知识产权服务机构",
+                "text": "December 2022 — TMSG received the Outstanding Intellectual Property Service Provider award from Kingsoft Cloud.",
+                "text_zh": "2022年12月，品牌环球检索荣获金山云授予的“卓越知识产权服务机构”奖项。",
+                "image": "api/award.php?f=05-kingsoft-cloud.jpg",
+                "imageAlt": "Kingsoft Cloud outstanding IP service provider trophy for TMSG",
+                "imageAlt_zh": "金山云授予 TMSG 的卓越知识产权服务机构奖杯"
+              },
+              {
+                "title": "Trusted Trademark Service Provider — Lianjia Real Estate",
+                "title_zh": "链家地产 — 值得信赖的商标服务供应商",
+                "text": "TMSG was recognized by Lianjia Real Estate as a Trusted Trademark Service Provider for its trademark services.",
+                "text_zh": "品牌环球检索荣获链家地产授予的“值得信赖的商标服务供应商”荣誉。",
+                "image": "api/award.php?f=06-lianjia.jpg",
+                "imageAlt": "Lianjia (链家) logo",
+                "imageAlt_zh": "链家标志"
+              }
+            ]
+          },
+          {
+            "key": "founder",
+            "title": "Founder’s professional recognition",
+            "title_zh": "创始人专业荣誉",
+            "note": "These are past individual appointments of TMSG founder Tao Wang. They are listed for reference and do not indicate current membership.",
+            "note_zh": "以上为 TMSG 创始人汪涛先生过往获得的个人聘任，仅供参考，不代表目前仍为相关专家库成员。",
+            "items": [
+              {
+                "title": "Expert for Overseas IP Protection Assistance (Beijing)",
+                "title_zh": "北京市海外知识产权维权援助专家",
+                "text": "September 2021 – August 2024 — TMSG founder Tao Wang served as an appointed expert for overseas intellectual property protection assistance in Beijing.",
+                "text_zh": "2021年9月至2024年8月，品牌环球检索创始人汪涛先生获聘担任北京市海外知识产权维权援助专家。",
+                "image": "api/award.php?f=01-beijing-expert.jpg",
+                "imageAlt": "Letter of appointment naming Tao Wang as a Beijing overseas IP protection assistance expert",
+                "imageAlt_zh": "聘请汪涛为北京市海外知识产权维权援助专家的聘书"
+              },
+              {
+                "title": "Guangzhou Intellectual Property Exchange Center Expert Pool",
+                "title_zh": "广州知识产权交易中心专家库入库专家",
+                "text": "June 2021 – June 2024 — Tao Wang was selected for the expert pool of the Guangzhou Intellectual Property Exchange Center.",
+                "text_zh": "2021年6月至2024年6月，汪涛先生入选广州知识产权交易中心专家库。",
+                "image": "api/award.php?f=02-guangzhou-expert.jpg",
+                "imageAlt": "Guangzhou IP Exchange Center expert database certificate for Tao Wang (identifiers redacted)",
+                "imageAlt_zh": "广州知识产权交易中心颁发给汪涛的入库专家荣誉证书（编号已遮盖）"
+              },
+              {
+                "title": "Greater Bay Area International IP Talent Harbor Expert Pool",
+                "title_zh": "粤港澳大湾区国际知识产权人才港专家库专家",
+                "text": "April 21, 2023 – April 21, 2026 — Tao Wang was appointed to the expert pool of the Guangdong–Hong Kong–Macao Greater Bay Area International Intellectual Property Talent Harbor.",
+                "text_zh": "2023年4月21日至2026年4月21日，汪涛先生获聘为粤港澳大湾区国际知识产权人才港专家库成员专家。",
+                "image": "api/award.php?f=03-gba-expert.jpg",
+                "imageAlt": "Letter of appointment naming Tao Wang to the Greater Bay Area International IP Talent Harbor expert pool",
+                "imageAlt_zh": "聘请汪涛担任粤港澳大湾区国际知识产权人才港专家库成员专家的聘书"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "why": {
+      "title": "Why Choose Us",
+      "body": "<p><strong>Trustworthiness and transparency</strong></p><p>As we find that trustworthiness is an essential feature of legal services, we have made transparency one of our most important company policies. For each service that we process, we will provide our clients with all the relevant details as well as the complete related documentation.</p><p><strong>Clear pricing</strong></p><p>Our quote lists professional fees, applicable official fees and known third-party costs. We confirm any additional scope and fees with you before proceeding.</p><p><strong>Continuous monitoring of local processes</strong></p><p>Since trademarks are handled by local attorneys in each jurisdiction, and all countries have their own unique trademark law, monitoring a portfolio of trademarks can become a complex experience. This is why TMSG has developed a unique docketing system which allows our trademark Consultants to monitor each local process with the required care and efficiency.</p><p><strong>A single channel of communication</strong></p><p>International trademark portfolios require dealing with inconveniences such as time differences, foreign currencies, and language barriers, among others. With TMSG, all communication and billing will be centralized through one channel. Our clients direct all their inquiries to us, ensuring easy and fluid communication.</p>",
+      "title_zh": "为何选择我们",
+      "body_zh": "<p><strong>值得信赖，公开透明</strong></p><p>我们深知诚信是法律服务的核心要素，因此将透明度作为公司最重要的政策之一。对于我们办理的每一项服务，都会向客户提供全部相关细节以及完整的相关文件。</p><p><strong>报价清晰透明</strong></p><p>报价列明专业服务费、适用官费及已知第三方费用。新增工作范围和费用将在开展前与您确认。</p><p><strong>持续监控各地流程</strong></p><p>由于商标在各法域均由当地律师办理，且各国都有其独特的商标法，管理商标组合可能十分复杂。为此，TMSG 开发了独特的案件管理系统，使我们的商标顾问能够以应有的细致和效率监控每一项当地程序。</p><p><strong>统一沟通渠道</strong></p><p>管理国际商标组合需要应对时差、外币、语言障碍等诸多不便。通过 TMSG，所有沟通和账单均通过同一渠道集中处理。客户只需将所有问题直接交给我们，即可确保沟通便捷顺畅。</p>"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "body": "<p>Trademark Global Search, LLC</p><p>137 E Elm Street, Greenwich, CT 06830, USA</p><p>Phone: <a href=\"tel:+19177205598\">+1 917-720-5598</a></p><p>General inquiries: <a href=\"mailto:support@trademarkglobalsearch.com\">support@trademarkglobalsearch.com</a></p><p>Direct: <a href=\"mailto:tao.wang@trademarkglobalsearch.com\">tao.wang@trademarkglobalsearch.com</a></p><p><img src=\"uploads/Pd1bc3f5e5b534cf98f2c585f36a948a9.png\"></p>",
+      "title_zh": "联系我们",
+      "body_zh": "<p>品牌环球检索有限责任公司（Trademark Global Search, LLC）</p><p>地址：137 E Elm Street, Greenwich, CT 06830, USA</p><p>电话：<a href=\"tel:+19177205598\">+1 917-720-5598</a></p><p>一般咨询：<a href=\"mailto:support@trademarkglobalsearch.com\">support@trademarkglobalsearch.com</a></p><p>直接联系：<a href=\"mailto:tao.wang@trademarkglobalsearch.com\">tao.wang@trademarkglobalsearch.com</a></p><p><img src=\"uploads/Pd1bc3f5e5b534cf98f2c585f36a948a9.png\"></p>"
+    },
+    "cases": {
+      "title": "Case Studies",
+      "title_zh": "经典案例",
+      "lead": "Selected matters, summarized without client names, marks or confidential terms.",
+      "lead_zh": "部分案例摘要，不披露客户名称、商标或保密条款。",
+      "summary": "Anonymized examples of international trademark disputes, portfolios and risk reviews coordinated by TMSG.",
+      "summary_zh": "TMSG协调处理的跨国商标争议、全球商标布局及风险评估匿名案例。",
+      "body": "",
+      "body_zh": "",
+      "items": [
+        {
+          "icon": "car",
+          "title": "Cross-border automotive trademark disputes",
+          "title_zh": "汽车行业跨国商标争议",
+          "text": "An automotive manufacturer faced trademark disputes across more than 20 countries. TMSG coordinated local proceedings and settlement negotiations, helping secure trademark protection in the markets sought.",
+          "text_zh": "某汽车企业在20多个国家面临商标争议。TMSG协调当地程序及和解谈判，协助客户在目标市场获得商标保护。"
+        },
+        {
+          "icon": "cloud",
+          "title": "International technology portfolio",
+          "title_zh": "科技企业全球商标布局",
+          "text": "A software and cloud-services business required trademark protection across major international markets. TMSG coordinated more than 300 trademark registrations and addressed U.S. trademark obstacles before the client’s IPO.",
+          "text_zh": "某软件及云服务企业需要在多个主要市场获得商标保护。TMSG协调300余件商标注册，并协助解决客户上市前的美国商标障碍。"
+        },
+        {
+          "icon": "shield",
+          "title": "Pre-IPO brand risk assessment",
+          "title_zh": "上市前品牌风险评估",
+          "text": "A digital platform required a review of overseas trademark risks ahead of listing. TMSG identified potential conflicts, assisted with mitigation and later coordinated a worldwide filing strategy.",
+          "text_zh": "某数字平台在上市前需要开展海外商标风险排查。TMSG识别潜在冲突、协助降低风险，并在后续协调全球申请策略。"
+        },
+        {
+          "icon": "bag",
+          "title": "Bad-faith registration challenges",
+          "title_zh": "海外恶意抢注维权",
+          "text": "A consumer-products group faced unauthorized trademark registrations by distributors in multiple markets. TMSG coordinated challenges with local professionals, helping remove registration obstacles.",
+          "text_zh": "某消费品集团在多个市场面临经销商未经授权的商标注册。TMSG协调当地专业人士提出挑战，协助消除注册障碍。"
+        },
+        {
+          "icon": "shield",
+          "title": "Defending trademark rights",
+          "title_zh": "商标权利答辩",
+          "text": "A fashion business faced infringement and cancellation proceedings in Italy. TMSG coordinated the defense and helped preserve the client’s trademark registration.",
+          "text_zh": "某时尚企业在意大利面临侵权及撤销程序。TMSG协调答辩，协助维持客户商标注册。"
+        }
+      ],
+      "note": "Past results do not guarantee future outcomes.",
+      "note_zh": "过往结果不代表未来结果。",
+      "cta": "Contact our team to discuss a similar matter.",
+      "cta_zh": "如有类似事务，欢迎联系我们。"
+    },
+    "network": {
+      "title": "Global Network",
+      "title_zh": "全球合作网络",
+      "heading": "A global network. One coordinated point of contact.",
+      "heading_zh": "全球合作网络，统一服务窗口。",
+      "summary": "TMSG coordinates with more than 400 law firms and IP agencies worldwide through one central point of contact.",
+      "summary_zh": "TMSG与全球400余家律师事务所及知识产权代理机构合作，通过统一服务窗口协调跨境事务。",
+      "body": "<p>TMSG maintains long-term cooperation with more than 400 law firms and intellectual property agencies worldwide. We coordinate local filing requirements, trademark prosecution, portfolio maintenance and dispute resolution across jurisdictions, helping clients manage communication, deadlines and costs through one central point of contact.</p>",
+      "body_zh": "<p>TMSG与全球400余家律师事务所及知识产权代理机构保持长期合作。我们协调各司法辖区的申请要求、商标审查、资产维护及争议解决，协助客户通过统一服务窗口管理沟通、期限及费用。</p>",
+      "regions": [
+        {
+          "label": "North America",
+          "label_zh": "北美"
+        },
+        {
+          "label": "Europe",
+          "label_zh": "欧洲"
+        },
+        {
+          "label": "Asia-Pacific",
+          "label_zh": "亚太"
+        },
+        {
+          "label": "Latin America",
+          "label_zh": "拉丁美洲"
+        },
+        {
+          "label": "Middle East",
+          "label_zh": "中东"
+        },
+        {
+          "label": "Africa",
+          "label_zh": "非洲"
+        }
+      ],
+      "note": "Partner firms are independent local law firms and IP agencies; they are not TMSG offices or employees.",
+      "note_zh": "合作机构均为独立的当地律师事务所及知识产权代理机构，并非TMSG的分支机构或员工。",
+      "cta": "Contact our team to discuss your target markets and trademark protection needs.",
+      "cta_zh": "联系我们，了解目标市场及商标保护方案。"
+    },
+    "insights": {
+      "title": "Insights",
+      "title_zh": "专业文章",
+      "lead": "General information, not legal advice",
+      "lead_zh": "一般信息，不构成法律意见",
+      "summary": "Short articles on international filing routes, U.S. trademark searches and responding to online brand infringement.",
+      "summary_zh": "关于国际申请途径、美国商标检索及网络品牌侵权应对的专业短文。",
+      "body": "",
+      "body_zh": "",
+      "articles": [
+        {
+          "slug": "madrid-vs-direct-filings",
+          "service": "madrid-system-filing-and-management",
+          "title": "Madrid System or Direct National Filings: Which Route Should You Choose?",
+          "title_zh": "马德里国际商标注册与单一国家申请：如何选择？",
+          "text": "A global trademark filing strategy should reflect target markets, ownership, budgets and long-term management needs. Madrid System filings and direct national or regional applications can complement each other.",
+          "text_zh": "全球商标布局需要结合目标市场、权利主体、预算以及长期管理需求。马德里国际注册与单一国家或区域申请并非相互排斥，合理组合往往更适合企业的实际业务。",
+          "body": "<h2>1. Understanding the two filing routes</h2><p>The Madrid System enables eligible applicants with a basic application or registration to seek protection in designated members through their office of origin. WIPO administers international registration, but designated offices determine protection under their own laws. Direct filings are made with the relevant national office; regional systems, such as the EU trademark system, offer another option. Protection ultimately depends on the applicable jurisdiction.</p><h2>2. Madrid advantages and limitations</h2><p>Centralized filing, subsequent designation, renewal and certain recordals can simplify management across multiple member markets. Fees vary by designation, class and scope, and local refusals or oppositions may require local counsel and additional expense. During the first five years, international registration depends on the basic mark. Loss of that basic right may affect the international registration; transformation may be available subject to strict deadlines and additional costs.</p><h2>3. When direct filing may be preferable</h2><p>Direct filing may be preferable when a target market is outside the Madrid System, the applicant lacks eligibility, the basic mark faces significant risk, or local examination practice calls for a tailored filing strategy. Independent filings in key markets can also reduce exposure to loss of the basic mark. They generally require separate management of local procedures, fees and deadlines.</p><h2>4. Building a combined filing strategy</h2><p>Start by prioritizing markets according to sales, manufacturing, financing, licensing and expansion plans. Confirm the applicant, mark, goods and services, and earlier rights. Compare expected official fees, professional fees, examination risks and maintenance costs. A company might file directly in key markets and use Madrid designations elsewhere, adding markets as its business expands. Track applicable priority deadlines separately rather than delaying all filings until the entire plan is finalized.</p><h2>5. How TMSG can help</h2><p>TMSG assists with global filing strategies, route and cost comparisons, local agent coordination, international registration, examination responses and ongoing portfolio management. We recommend defining protection scope and budgets before filing and periodically reviewing portfolios as business needs evolve.</p>",
+          "body_zh": "<h2>一、两种申请途径的基本区别</h2><p>马德里体系允许符合资格的申请人通过原属局提交国际申请，并指定希望获得保护的成员。申请人通常需要在原属局拥有基础申请或注册。世界知识产权组织（WIPO）办理国际注册的形式审查及登记，各指定成员仍依据当地法律决定是否给予保护。单一国家申请则直接向目标国家主管机关提交；欧盟等区域制度也可作为独立选择。不同途径最终获得的保护均受相关司法辖区法律约束。</p><h2>二、马德里体系的优势与限制</h2><p>当同一商标需要覆盖多个成员市场时，集中申请、后期指定、续展及部分变更手续有助于减少重复管理工作。不过，官费因指定成员、类别和申请范围而异；如发生临时驳回、异议或其他当地程序，仍可能需要当地律师并产生额外费用。国际注册最初五年依赖基础商标，基础权利失效可能影响国际注册。符合条件时可考虑转化，但存在严格期限及新增费用。</p><h2>三、何时考虑直接申请</h2><p>如果目标市场不属于马德里体系、企业无法满足国际申请资格、基础商标存在较大争议风险，或者需要针对当地审查实践调整申请方案，直接申请可能更加合适。对于重要市场，独立申请也可以降低基础商标失效所造成的连带影响。直接申请通常需要逐一管理当地程序、费用和期限，因此应提前建立统一台账。</p><h2>四、如何制定组合申请方案</h2><p>建议先根据实际销售、生产、融资、授权和未来扩张计划确定优先国家；核查申请主体、商标图样、商品服务及在先权利；再比较两种途径的预计官费、代理费、审查风险和维护成本。举例而言，企业可以对核心市场采用直接申请，对其他符合条件的成员市场采用马德里指定，并根据业务发展开展后期指定。涉及优先权时，应单独核算适用期限，不应等待全部市场方案确定后才行动。</p><h2>五、TMSG 如何协助</h2><p>TMSG 可协助企业制定全球商标布局方案，比较申请途径及费用，协调当地代理、国际注册、审查意见答复和后续资产管理。我们建议在正式申请前明确保护范围和预算，并根据业务变化定期复核全球商标组合。</p>",
+          "references": [
+            "https://www.wipo.int/en/web/madrid-system/faq",
+            "https://www.wipo.int/publications/en/details.jsp?id=4707&plang=EN"
+          ],
+          "oldSlugs": [
+            "madrid-or-national-filings"
+          ],
+          "date": "2026-12-02",
+          "author": "TMSG editorial team",
+          "author_zh": "TMSG 编辑团队",
+          "disclaimer": "This article provides general information and is not legal advice for a specific matter.",
+          "disclaimer_zh": "本文为一般性信息，不构成针对具体案件的法律意见。",
+          "serviceLabel": "Madrid System Filing & Management",
+          "serviceLabel_zh": "马德里国际商标注册及管理"
+        },
+        {
+          "slug": "us-trademark-clearance",
+          "service": "us-trademark-availability-search",
+          "title": "Trademark Clearance and Risk Assessment Before Entering the U.S. Market",
+          "title_zh": "品牌进入美国市场前的商标检索与风险评估",
+          "text": "U.S. trademark protection involves both registrability and commercial-use risk. Businesses should consider clearance before committing to a brand name, launch, packaging or advertising.",
+          "text_zh": "美国商标保护不仅涉及注册可行性，也涉及商业使用风险。企业应在品牌命名、产品上市、包装制作及广告投入前开展与业务范围相匹配的检索。",
+          "body": "<h2>1. Why exact-match searches are insufficient</h2><p>Likelihood-of-confusion analysis extends beyond identical names. Appearance, sound, meaning, overall commercial impression and the relationship between goods and services can matter. Goods and services in different Nice classes may still be related; software and associated online services, for example, may overlap commercially.</p><h2>2. Federal records and common-law searches</h2><p>USPTO database searches should cover earlier registrations and applications, considering spelling variants, word order, pronunciation and related goods or services. Actual U.S. use can create unregistered rights, so agreed searches may also cover websites, marketplaces, social media, app stores, business names and other market sources. A market reference should be evaluated for the nature, timing, geography and scope of use rather than automatically treated as proof of priority.</p><h2>3. Registration risk versus use risk</h2><p>Filing or obtaining a registration does not establish that every commercial use is risk-free. Earlier unregistered rights, overlapping sales channels and how the brand is actually presented may influence later disputes. Conversely, a search hit does not automatically require abandoning a mark; the overall marks, rights, actual use and alternatives should be evaluated. Qualified counsel should advise on specific infringement questions.</p><h2>4. From screening to actionable reporting</h2><p>A staged process can begin with screening for obvious conflicts, followed by comprehensive searches for shortlisted marks and evaluation of key risks in light of market plans. A useful report identifies search scope, principal conflicts, related goods or services, market-use leads, risk levels and recommendations such as revising a name, narrowing scope or investigating further. Database coverage, update timing and evidence availability limit any search.</p><h2>5. Integrating clearance into business decisions</h2><p>Businesses entering U.S. e-commerce, software, automotive or consumer markets should consider clearance before substantial investment in packaging, inventory, advertising and distribution. TMSG coordinates preliminary screening, comprehensive searches, common-law searches and risk assessment to support filing and brand-use decisions. No search guarantees registration or absence of infringement.</p>",
+          "body_zh": "<h2>一、为什么简单查重不够</h2><p>美国商标审查及争议处理中，混淆可能性分析并不限于名称是否完全相同。标志的外观、发音、含义和整体商业印象，以及商品服务的相关性，均可能影响判断。不同尼斯类别的商品服务也可能相关。例如，软件与相关在线服务可能存在市场联系，不能仅依据类别不同排除风险。</p><h2>二、官方检索与普通法检索</h2><p>USPTO 数据库检索应覆盖在先注册及申请，结合拼写变体、词序、发音和相关商品服务进行分析。美国实际使用可能形成未注册商标权利，因此还应按委托范围排查网站、电商平台、社交媒体、应用商店、企业名称及其他市场使用信息。发现未注册标识时，应进一步核实使用性质、时间、地域和商品服务，不应仅凭网页出现就认定存在优先权。</p><h2>三、区分注册风险与使用风险</h2><p>商标能够申请或取得注册，并不代表其在所有商业场景下均无侵权风险。在先未注册权利、销售渠道重叠、品牌实际展示方式等可能影响后续争议。反之，某项官方检索结果也不一定意味着必须放弃品牌，应结合标志整体、权利范围、实际使用及可选方案进一步分析。涉及具体侵权法律判断时，应由具备相应资格的律师提供意见。</p><h2>四、从候选名称筛选到报告交付</h2><p>建议采用分阶段方式：首先进行初步筛查，排除明显冲突；其次对重点候选名称开展全面检索；最后结合市场计划评估关键风险。报告应列明检索范围、主要冲突、相关商品服务、市场使用线索、风险等级和建议，例如调整名称、缩小项目范围或进一步调查。检索存在数据库覆盖、信息更新时间和可获得证据等限制，应在决策时一并考虑。</p><h2>五、将检索纳入商业决策</h2><p>对于拟在美国开展电商、软件、汽车、消费品等业务的企业，建议在大量投入包装、库存、广告和渠道建设前完成重点风险核查。TMSG 可提供初步筛查、深度检索、普通法检索及风险评估协调服务，协助客户制定更稳妥的申请和品牌使用策略。检索不能保证注册成功或不存在侵权。</p>",
+          "references": [
+            "https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks",
+            "https://www.uspto.gov/trademarks/search/likelihood-confusion"
+          ],
+          "oldSlugs": [
+            "before-launching-in-the-us"
+          ],
+          "date": "2026-12-02",
+          "author": "TMSG editorial team",
+          "author_zh": "TMSG 编辑团队",
+          "disclaimer": "This article provides general information and is not legal advice for a specific matter.",
+          "disclaimer_zh": "本文为一般性信息，不构成针对具体案件的法律意见。",
+          "serviceLabel": "U.S. Trademark Clearance & Risk Assessment",
+          "serviceLabel_zh": "美国商标深度检索与风险评估"
+        },
+        {
+          "slug": "online-brand-infringement",
+          "service": "online-brand-monitoring-and-enforcement",
+          "title": "Responding to Online Brand Infringement: A Practical Guide",
+          "title_zh": "全球网络品牌侵权监测与维权实务",
+          "text": "After a brand enters international markets, counterfeit goods, impersonating accounts, copied apps and infringing websites can undermine consumer trust and commercial interests. Effective protection combines monitoring, evidence verification, appropriate complaints and follow-up.",
+          "text_zh": "品牌进入国际市场后，假冒商品、仿冒账号、盗版应用及侵权网站可能影响消费者信任和商业利益。有效保护应结合持续监测、证据核查、适当投诉及后续跟进。",
+          "body": "<h2>1. Define monitoring scope and priorities</h2><p>Build monitoring rules using brand names, logos, product characteristics and priority markets. Marketplaces, social media, app stores, search engines and independent websites present different risks; set monitoring frequency accordingly. Suspected counterfeit sales, fraudulent redirection, impersonating accounts and malicious imitation apps may merit priority review.</p><h2>2. Verify leads and preserve evidence</h2><p>Record full URLs, screenshots, discovery dates, seller or account details and relevant evidence of rights. Where appropriate, document prices, sales territories and transaction information. Distinguish suspected counterfeits from lawful resale, commentary and other potentially legitimate uses. Avoid asserting infringement before reviewing the facts.</p><h2>3. Select the appropriate complaint channel</h2><p>Platforms use different reporting processes. Select trademark, copyright or other applicable channels according to the conduct, and verify territorial scope, ownership and authorization. The U.S. DMCA notice-and-takedown process concerns copyright infringement, not trademark disputes generally. Complaints should accurately identify rights and the specific material at issue; complex cases may require local legal advice.</p><h2>4. Follow up and assess escalation</h2><p>A complaint does not guarantee removal. A platform may request more evidence, reject a report or receive an appeal. Track outcomes and reasons, then assess additional evidence, resubmission or other lawful routes. Persistent, high-value or complex cross-border matters may warrant consideration of warning letters, domain disputes, customs measures or litigation, subject to costs and enforceability.</p><h2>5. Build an ongoing protection program</h2><p>Maintain a central record of leads and evidence, and regularly review new findings, verification results, complaint status and repeat activity. Use those results to refine monitoring rules. TMSG assists with multi-platform monitoring, verification, evidence preservation, complaints and follow-up, connecting online enforcement with trademark portfolio management. Scope, frequency, fees and enforcement routes are agreed with clients; successful removal cannot be guaranteed.</p>",
+          "body_zh": "<h2>一、建立监测范围与优先级</h2><p>根据品牌名称、商标图样、产品特征及重点市场建立关键词和监测规则。电商平台、社交媒体、应用商店、搜索引擎和独立网站的风险类型有所不同，应结合实际渠道确定监测频率。对假冒销售、诈骗引流、仿冒官方账号及恶意应用等可能造成较大损害的线索，可优先核查。</p><h2>二、核查线索与保存证据</h2><p>发现疑似侵权内容后，应记录完整链接、页面截图、发现日期、销售主体及可获得的账号信息，并保存相关权利证明。必要时记录商品价格、销售区域及交易信息。注意区分真正的假冒商品、合法转售、评论性使用和其他可能存在合法依据的情形。未经核查不宜直接认定侵权。</p><h2>三、选择合适的投诉渠道</h2><p>各平台通常有不同的知识产权投诉程序，权利人应根据侵权类型选择商标、版权或其他适用渠道，并核查地域、权属和授权文件。美国 DMCA 通知下架程序主要针对版权侵权，而非所有商标争议。投诉应准确陈述权利基础和具体侵权内容，避免超出权利范围；涉及复杂争议时，建议先征求当地律师意见。</p><h2>四、跟进处置并评估升级措施</h2><p>提交投诉不代表一定下架。平台可能要求补充证据、拒绝投诉或收到对方申诉。应记录处理状态和反馈原因，评估是否补充资料、重新提交或通过其他合法渠道处理。对持续侵权、高价值损失或跨境复杂案件，可进一步考虑警告函、域名争议程序、海关保护或诉讼，并评估成本及可执行性。</p><h2>五、建立长期品牌保护机制</h2><p>建议建立统一的侵权线索及证据台账，定期统计新增线索、核查结果、投诉状态和重复侵权情况，并根据结果优化关键词与监测范围。TMSG 可协助开展多平台监测、线索核查、证据留存、投诉及结果跟进，将市场净化与商标资产管理相结合。具体范围、频率、费用及处置路径根据客户需求约定，不保证所有投诉均能成功。</p>",
+          "references": [
+            "https://www.copyright.gov/512/",
+            "https://www.copyright.gov/dmca-directory/"
+          ],
+          "oldSlugs": [
+            "responding-to-online-infringement"
+          ],
+          "date": "2026-12-02",
+          "author": "TMSG editorial team",
+          "author_zh": "TMSG 编辑团队",
+          "disclaimer": "This article provides general information and is not legal advice for a specific matter.",
+          "disclaimer_zh": "本文为一般性信息，不构成针对具体案件的法律意见。",
+          "serviceLabel": "Online Brand Monitoring & Enforcement",
+          "serviceLabel_zh": "全球数字平台监测与市场净化"
+        }
+      ],
+      "note": "General information, not legal advice. For advice on a specific matter, contact our team.",
+      "note_zh": "一般信息，不构成法律意见。如需针对具体事务的意见，请联系我们。"
+    }
+  },
+  "services": [
+    {
+      "id": 129,
+      "slug": "global-trademark-consultancy",
+      "title": "Global Trademark Strategy and Planning",
+      "category": "strategy",
+      "summary": "We assess your business plans, target markets, applicant structure and existing portfolio. We recommend filing priorities, appropriate goods and services, and direct national, regional or Madrid System filing routes.",
+      "image": "uploads/20201106132008.jpg",
+      "featured": true,
+      "sort": 0,
+      "body": "<p>We assess your business plans, target markets, applicant structure and existing portfolio. We recommend filing priorities, appropriate goods and services, and direct national, regional or Madrid System filing routes.</p><ul><li>Market prioritization</li><li>Applicant selection</li><li>Scope of goods and services</li><li>Direct local filings versus the Madrid System</li><li>Phased filing plan</li></ul>",
+      "title_zh": "全球商标布局与规划",
+      "summary_zh": "我们结合商业计划、目标市场、申请主体及现有商标资产，制定申请优先顺序、商品服务范围及单一国家、区域或马德里申请方案。",
+      "body_zh": "<p>我们结合商业计划、目标市场、申请主体及现有商标资产，制定申请优先顺序、商品服务范围及单一国家、区域或马德里申请方案。</p><ul><li>市场优先顺序</li><li>申请主体选择</li><li>商品及服务范围</li><li>单一国家申请与马德里体系的比较</li><li>分阶段申请计划</li></ul>"
+    },
+    {
+      "id": 134,
+      "slug": "global-trademark-registration",
+      "title": "Global Trademark Registration",
+      "category": "strategy",
+      "summary": "We coordinate national, regional and Madrid System trademark filings based on target markets, ownership and business priorities.",
+      "image": "uploads/20201106132636.jpg",
+      "featured": true,
+      "sort": 1,
+      "body": "<p>We coordinate national, regional and Madrid System trademark filings based on target markets, ownership and business priorities. Our team assists with goods and services descriptions, filing documents, local requirements, prosecution and registration reporting. We track progress and advise on subsequent maintenance requirements with local professionals.</p>",
+      "title_zh": "全球商标注册",
+      "summary_zh": "我们根据目标市场、权属安排及业务重点协调单一国家、区域及马德里国际商标申请，协助拟定商品服务项目、准备申请文件、核查当地要求、跟进审查及注册，并与当地专业人士协调后续维护事项。",
+      "body_zh": "<p>我们根据目标市场、权属安排及业务重点协调单一国家、区域及马德里国际商标申请，协助拟定商品服务项目、准备申请文件、核查当地要求、跟进审查及注册，并与当地专业人士协调后续维护事项。</p>"
+    },
+    {
+      "id": 154,
+      "slug": "madrid-system-filing-and-management",
+      "title": "Madrid System Filing & Management",
+      "title_zh": "马德里国际商标注册及管理",
+      "category": "strategy",
+      "featured": true,
+      "summary": "We assist with international registration strategy, subsequent designations, provisional refusals, renewals and changes, including transformation where applicable.",
+      "summary_zh": "我们协助制定国际注册策略，办理后期指定、临时驳回答复、续展及变更，以及适用情况下的转化申请。",
+      "body": "<p>We assist with international registration strategy, subsequent designations, provisional refusals, renewals and changes, including transformation where applicable.</p>",
+      "body_zh": "<p>我们协助制定国际注册策略，办理后期指定、临时驳回答复、续展及变更，以及适用情况下的转化申请。</p>",
+      "image": "uploads/20201106132636.jpg",
+      "sort": 2
+    },
+    {
+      "id": 127,
+      "slug": "trademark-preliminary-search",
+      "title": "Preliminary Trademark Search",
+      "category": "search",
+      "summary": "We screen proposed trademarks in agreed markets to identify obvious identical or similar earlier marks.",
+      "image": "uploads/20201106131958.jpg",
+      "featured": true,
+      "sort": 3,
+      "body": "<p>We screen proposed trademarks in agreed markets to identify obvious identical or similar earlier marks. The results help prioritize candidate names and determine whether a more comprehensive search is appropriate. Search coverage, databases and fees are agreed before work begins. A preliminary search does not establish availability or guarantee registration or safe use.</p>",
+      "title_zh": "商标初步检索",
+      "summary_zh": "我们针对拟使用商标在约定市场开展初步筛查，识别明显相同或近似的在先商标，协助筛选候选名称并判断是否需要进一步全面检索。",
+      "body_zh": "<p>我们针对拟使用商标在约定市场开展初步筛查，识别明显相同或近似的在先商标，协助筛选候选名称并判断是否需要进一步全面检索。检索范围、数据库及费用在委托前确认。初步检索不等同于全面风险评估，也不保证注册成功或使用无风险。</p>"
+    },
+    {
+      "id": 126,
+      "slug": "us-trademark-availability-search",
+      "title": "U.S. Trademark Clearance & Risk Assessment",
+      "category": "search",
+      "summary": "We offer preliminary screening, comprehensive USPTO and common law searches, and risk assessment before filing or launching a brand.",
+      "image": "uploads/20201106132145.jpg",
+      "featured": true,
+      "sort": 4,
+      "body": "<p>We offer preliminary screening, comprehensive USPTO and common law searches, and risk assessment before filing or launching a brand. Our report identifies potentially conflicting marks, relevant goods and services, market-use findings, risk levels and practical next steps. Search scope and fees are agreed in advance; results do not guarantee registration or safe use.</p>",
+      "title_zh": "美国商标深度检索与风险评估",
+      "summary_zh": "我们提供申请或品牌上线前的初步筛查、美国官方数据库及普通法深度检索和风险评估。",
+      "body_zh": "<p>我们提供申请或品牌上线前的初步筛查、美国官方数据库及普通法深度检索和风险评估。报告包括潜在冲突商标、商品服务相关性、市场使用线索、风险等级及应对建议。检索范围和费用事先约定，检索结果不保证注册成功或使用无风险。</p>"
+    },
+    {
+      "id": 132,
+      "slug": "trademark-availability-search",
+      "title": "Global Trademark Clearance Search",
+      "category": "search",
+      "summary": "We coordinate trademark clearance searches in target jurisdictions before filing or launching a brand.",
+      "image": "uploads/20201106132443.jpg",
+      "featured": false,
+      "sort": 5,
+      "body": "<p>We coordinate trademark clearance searches in target jurisdictions before filing or launching a brand. Searches cover relevant official trademark records and, where agreed and available, other market-use sources. We review potentially conflicting marks, relevant goods and services, and local registration and use risks with local professionals where needed. Findings support filing strategies, alternative names or adjustments to the scope of protection. Search limitations and fees are agreed in advance; results are not a guarantee.</p>",
+      "title_zh": "全球商标深度检索",
+      "summary_zh": "我们在商标申请或品牌上线前协调目标司法辖区的商标深度检索。",
+      "body_zh": "<p>我们在商标申请或品牌上线前协调目标司法辖区的商标深度检索。检索覆盖相关官方商标档案，并在约定且可获得的情况下检索其他市场使用信息。我们分析潜在冲突商标、相关商品服务及当地注册和使用风险，必要时协调当地专业人士。检索结果用于制定申请策略、筛选替代名称或调整保护范围。检索限制及费用事先确认，不保证结果。</p>"
+    },
+    {
+      "id": 136,
+      "slug": "response-to-office-action",
+      "title": "Office Action Responses",
+      "category": "disputes",
+      "summary": "We review examination reports and provisional refusals, identify the grounds and applicable deadlines, assess response options and coordinate evidence and submissions with qualified local counsel.",
+      "image": "uploads/20201106132754.jpg",
+      "featured": false,
+      "sort": 6,
+      "body": "<p>We review examination reports and provisional refusals, identify the grounds and applicable deadlines, assess response options and coordinate evidence and submissions with qualified local counsel. We explain potential amendments, arguments and costs before proceeding.</p>",
+      "title_zh": "商标审查意见答复",
+      "summary_zh": "我们审查商标审查意见及临时驳回通知，明确理由和期限，评估答复方案，并协调具备资格的当地律师准备证据及答复文件。",
+      "body_zh": "<p>我们审查商标审查意见及临时驳回通知，明确理由和期限，评估答复方案，并协调具备资格的当地律师准备证据及答复文件。在办理前说明可能的修改、抗辩方案及费用。</p>"
+    },
+    {
+      "id": 137,
+      "slug": "trademark-rejection-review",
+      "title": "Refusal Reviews & Appeals",
+      "category": "disputes",
+      "summary": "We assess refusal decisions, applicable review or appeal procedures, deadlines and available evidence.",
+      "image": "uploads/20201106132825.jpg",
+      "featured": false,
+      "sort": 7,
+      "body": "<p>We assess refusal decisions, applicable review or appeal procedures, deadlines and available evidence. Working with qualified local counsel, we develop a response strategy and coordinate submissions and case progress. We explain the available options and risks; outcomes depend on the facts and applicable law.</p>",
+      "title_zh": "商标驳回复审及上诉",
+      "summary_zh": "我们评估驳回决定、适用复审或上诉程序、期限及可用证据，并与具备资格的当地律师制定应对策略，协调提交文件及案件进展。",
+      "body_zh": "<p>我们评估驳回决定、适用复审或上诉程序、期限及可用证据，并与具备资格的当地律师制定应对策略，协调提交文件及案件进展。我们说明可选方案及风险，结果取决于具体事实及适用法律。</p>"
+    },
+    {
+      "id": 138,
+      "slug": "response-to-opposition-and-cancellation",
+      "title": "Opposition & Cancellation Defense",
+      "category": "disputes",
+      "summary": "We assist applicants and owners facing third-party opposition, cancellation or invalidation proceedings.",
+      "image": "uploads/20201106132857.jpg",
+      "featured": false,
+      "sort": 8,
+      "body": "<p>We assist applicants and owners facing third-party opposition, cancellation or invalidation proceedings. We assess the claims, identify procedural deadlines, coordinate defense evidence and submissions, and explore settlement options with local counsel. This defensive service is separate from filing an opposition against a third-party application.</p>",
+      "title_zh": "商标异议及撤销答辩",
+      "summary_zh": "我们协助商标申请人及权利人应对第三方异议、撤销或无效程序，评估对方主张、明确程序期限、协调答辩证据及文件，并与当地律师探讨和解方案。",
+      "body_zh": "<p>我们协助商标申请人及权利人应对第三方异议、撤销或无效程序，评估对方主张、明确程序期限、协调答辩证据及文件，并与当地律师探讨和解方案。本服务与主动针对第三方商标申请提出异议的服务相区分。</p>"
+    },
+    {
+      "id": 155,
+      "slug": "trademark-opposition-proceedings",
+      "title": "Trademark Opposition Proceedings",
+      "title_zh": "商标异议申请",
+      "category": "disputes",
+      "featured": false,
+      "summary": "We assess potential grounds for challenging third-party trademark applications, gather evidence and coordinate opposition proceedings with local counsel. Available grounds and deadlines vary by jurisdiction.",
+      "summary_zh": "我们评估针对第三方商标申请提出异议的理由，收集证据并协调当地律师办理异议程序。适用理由和期限因司法辖区而异。",
+      "body": "<p>We assess potential grounds for challenging third-party trademark applications, gather evidence and coordinate opposition proceedings with local counsel. Available grounds and deadlines vary by jurisdiction.</p>",
+      "body_zh": "<p>我们评估针对第三方商标申请提出异议的理由，收集证据并协调当地律师办理异议程序。适用理由和期限因司法辖区而异。</p>",
+      "image": "uploads/20201106133122.jpg",
+      "sort": 9,
+      "oldSlugs": [
+        "trademark-opposition-and-cancellation"
+      ]
+    },
+    {
+      "id": 139,
+      "slug": "trademark-negotiation-for-co-existence",
+      "title": "Trademark Coexistence Negotiations",
+      "category": "disputes",
+      "summary": "In some jurisdictions, obtaining a letter of consent from a holder of earlier rights or reaching a trademark coexistence arrangement may help overcome a registration obstacle.",
+      "image": "uploads/20201106132937.jpg",
+      "featured": false,
+      "sort": 10,
+      "body": "<p>In some jurisdictions, obtaining a letter of consent from a holder of earlier rights or reaching a trademark coexistence arrangement may help overcome a registration obstacle. We assess whether negotiation is viable, contact rights holders, and assist with negotiations. The legal effect depends on local law and the outcome of the relevant authority’s examination.</p>",
+      "title_zh": "商标共存谈判",
+      "summary_zh": "在部分司法辖区，取得在先权利人的同意书或达成商标共存安排，可能有助于克服注册障碍。",
+      "body_zh": "<p>在部分司法辖区，取得在先权利人的同意书或达成商标共存安排，可能有助于克服注册障碍。我们评估谈判的可行性，联系相关权利人并协助谈判。其法律效力取决于当地法律及主管机关的审查结果。</p>"
+    },
+    {
+      "id": 140,
+      "slug": "co-existence-agreement-draft",
+      "title": "Trademark Coexistence Agreements",
+      "category": "disputes",
+      "summary": "We help structure coexistence arrangements and coordinate with counsel to draft and review agreements. Acceptance and legal effect vary by jurisdiction.",
+      "image": "uploads/20201106133021.jpg",
+      "featured": false,
+      "sort": 11,
+      "body": "<p>We help structure coexistence arrangements and coordinate with counsel to draft and review agreements that define how each party may use its marks, the goods or services and territories covered, and other agreed terms. Acceptance and legal effect vary by jurisdiction.</p>",
+      "title_zh": "商标共存协议",
+      "summary_zh": "我们协助设计共存安排，并协调律师起草和审核协议。其接受程度及法律效力因司法辖区而异。",
+      "body_zh": "<p>我们协助设计共存安排，并协调律师起草和审核协议，明确各方使用商标的方式、所涵盖的商品或服务及地域范围以及其他约定条款。其接受程度及法律效力因司法辖区而异。</p>"
+    },
+    {
+      "id": 148,
+      "slug": "trademark-litigation",
+      "title": "Trademark Litigation & Dispute Resolution",
+      "category": "disputes",
+      "summary": "We coordinate complex international trademark disputes, including infringement matters, administrative and court proceedings, and settlement negotiations.",
+      "image": "uploads/20201106133934.jpg",
+      "featured": false,
+      "sort": 12,
+      "body": "<p>We coordinate complex international trademark disputes, including infringement matters, administrative and court proceedings, and settlement negotiations. Our team assists with case assessment, evidence organization, strategy coordination, progress reporting and budget management. Qualified local attorneys provide jurisdiction-specific legal advice and court representation.</p>",
+      "title_zh": "商标诉讼及争议解决",
+      "summary_zh": "我们协调复杂跨国商标争议，包括侵权案件、行政及司法程序和和解谈判，协助案件评估、证据整理、策略协调、进度汇报及预算管理。",
+      "body_zh": "<p>我们协调复杂跨国商标争议，包括侵权案件、行政及司法程序和和解谈判，协助案件评估、证据整理、策略协调、进度汇报及预算管理。由具备当地执业资格的律师提供当地法律意见及诉讼代理。</p>"
+    },
+    {
+      "id": 149,
+      "slug": "trademark-invalidation-and-cancellation",
+      "title": "Trademark Invalidation & Cancellation",
+      "category": "disputes",
+      "summary": "Depending on local law, a third-party trademark registration may be challenged on grounds such as bad-faith registration, conflict with earlier rights, lack of distinctiveness or non-use.",
+      "image": "uploads/20201106134001.jpg",
+      "featured": false,
+      "sort": 13,
+      "body": "<p>Depending on local law, a third-party trademark registration may be challenged on grounds such as bad-faith registration, conflict with earlier rights, lack of distinctiveness, continuous non-use for the statutory period, or other statutory grounds. We help investigate earlier rights, assess the case, gather evidence, develop a strategy, and coordinate proceedings with local counsel.</p>",
+      "title_zh": "商标无效及撤销",
+      "summary_zh": "根据当地法律，可以基于恶意注册、与在先权利冲突、缺乏显著性或连续不使用等理由对第三方注册商标提出挑战。",
+      "body_zh": "<p>根据当地法律，可以基于恶意注册、与在先权利冲突、缺乏显著性、在法定期间内连续不使用或其他法定理由，对第三方注册商标提出挑战。我们协助调查在先权利、评估案件、收集证据、制定策略，并协调当地律师推进相关程序。</p>"
+    },
+    {
+      "id": 135,
+      "slug": "trademark-database-management",
+      "title": "Trademark Portfolio Management",
+      "category": "portfolio",
+      "summary": "We maintain centralized records of trademark applications and registrations, track case status and deadlines, and coordinate renewals, ownership changes and other maintenance work.",
+      "image": "uploads/20201106132715.jpg",
+      "featured": false,
+      "sort": 14,
+      "body": "<p>We maintain centralized records of trademark applications and registrations, track case status and deadlines, and coordinate renewals, ownership changes and other maintenance work. Regular reporting helps clients review protection coverage, prioritize actions and manage international portfolios efficiently.</p>",
+      "title_zh": "商标资产管理",
+      "summary_zh": "我们集中管理商标申请及注册档案，跟进案件状态及期限，协调续展、权属变更及其他维护工作，并通过定期报告协助客户审查保护范围、确定工作重点及高效管理全球商标资产。",
+      "body_zh": "<p>我们集中管理商标申请及注册档案，跟进案件状态及期限，协调续展、权属变更及其他维护工作，并通过定期报告协助客户审查保护范围、确定工作重点及高效管理全球商标资产。</p>"
+    },
+    {
+      "id": 141,
+      "slug": "trademark-owner-name-change",
+      "title": "Trademark Owner Name & Address Changes",
+      "category": "portfolio",
+      "summary": "We coordinate recordal of changes to an existing owner’s name or address, review supporting documents and update portfolio records.",
+      "image": "uploads/20201106133051.png",
+      "featured": false,
+      "sort": 15,
+      "body": "<p>We coordinate recordal of changes to an existing owner’s name or address, review supporting documents and update portfolio records. This service does not transfer ownership.</p>",
+      "title_zh": "商标权人名义及地址变更",
+      "summary_zh": "我们协助办理现有权利人名义或地址变更登记，审核证明文件并更新商标档案。",
+      "body_zh": "<p>我们协助办理现有权利人名义或地址变更登记，审核证明文件并更新商标档案。本服务不涉及权利主体转移。</p>"
+    },
+    {
+      "id": 142,
+      "slug": "trademark-right-assignment",
+      "title": "Trademark Assignments",
+      "category": "portfolio",
+      "summary": "Corporate reorganizations and asset transactions may involve transferring trademark rights. We review ownership, plan transfers, prepare supporting documents and coordinate recordal of assignments with local agents.",
+      "image": "uploads/20201106133122.jpg",
+      "featured": false,
+      "sort": 16,
+      "body": "<p>Corporate reorganizations and asset transactions may involve transferring trademark rights. We review ownership, plan transfers, prepare supporting documents and coordinate recordal of assignments with local agents.</p><h3>What we help with</h3><ul><li>Reviewing ownership across group companies and jurisdictions</li><li>Planning assignments to consolidate marks under the appropriate entity</li><li>Preparing and reviewing assignment documents</li><li>Coordinating recordal with local agents and updating portfolio records</li></ul><p>Changes to an existing owner’s name or address are handled under Trademark Owner Name & Address Changes.</p>",
+      "title_zh": "商标转让",
+      "summary_zh": "企业重组及资产交易可能涉及商标权转移。我们核查商标权属、制定转让方案、准备相关文件，并协调当地代理办理转让登记。",
+      "body_zh": "<p>企业重组及资产交易可能涉及商标权转移。我们核查商标权属、制定转让方案、准备相关文件，并协调当地代理办理转让登记。</p><h3>服务内容</h3><ul><li>核查集团公司及各司法辖区的商标权属</li><li>规划转让方案，将商标归集至合适主体</li><li>准备及审核转让文件</li><li>协调当地代理办理转让登记并更新商标档案</li></ul><p>现有权利人名义或地址变更，请参见“商标权人名义及地址变更”服务。</p>"
+    },
+    {
+      "id": 144,
+      "slug": "trademark-renewal-and-maintenance",
+      "title": "Trademark Renewal & Maintenance",
+      "category": "portfolio",
+      "summary": "We monitor renewal and maintenance deadlines and coordinate filings, use declarations and supporting evidence where required.",
+      "image": "uploads/20201106133709.jpg",
+      "featured": false,
+      "sort": 17,
+      "body": "<p>We monitor renewal and maintenance deadlines and coordinate filings, use declarations and supporting evidence where required. Requirements vary by jurisdiction; we help clients identify upcoming obligations and prepare necessary materials in advance.</p>",
+      "title_zh": "商标续展及维护",
+      "summary_zh": "我们监控续展及维护期限，协调续展、使用声明及必要证据的提交。",
+      "body_zh": "<p>我们监控续展及维护期限，协调续展、使用声明及必要证据的提交。各司法辖区要求不同，我们协助客户识别即将到期的义务并提前准备所需材料。</p>"
+    },
+    {
+      "id": 145,
+      "slug": "trademark-licensing-service",
+      "title": "Trademark Licensing",
+      "category": "portfolio",
+      "summary": "We assist with trademark licensing arrangements, including coordinating agreement drafting and review, defining covered marks, goods, territories and permitted use, and arranging recordal where applicable.",
+      "image": "uploads/20201106133803.jpg",
+      "featured": false,
+      "sort": 18,
+      "body": "<p>We assist with trademark licensing arrangements, including coordinating agreement drafting and review, defining covered marks, goods, territories and permitted use, and arranging recordal where applicable. Local counsel advises on local legal requirements.</p>",
+      "title_zh": "商标许可",
+      "summary_zh": "我们协助商标许可安排，包括协调许可协议起草及审核，明确许可商标、商品服务、地域及使用范围，并在适用情况下办理备案。",
+      "body_zh": "<p>我们协助商标许可安排，包括协调许可协议起草及审核，明确许可商标、商品服务、地域及使用范围，并在适用情况下办理备案。当地律师就当地法律要求提供意见。</p>"
+    },
+    {
+      "id": 150,
+      "slug": "trademark-due-diligence",
+      "title": "Trademark Due Diligence",
+      "category": "portfolio",
+      "summary": "We review trademark portfolios in connection with business transactions, licensing, financing and pre-IPO risk assessment.",
+      "image": "uploads/20201106134029.jpg",
+      "featured": false,
+      "sort": 19,
+      "body": "<p>We review trademark portfolios in connection with business transactions, licensing, financing and pre-IPO risk assessment. Our work includes checking ownership, status, scope of protection and potential disputes, identifying gaps and recommending corrective steps.</p>",
+      "title_zh": "商标尽职调查",
+      "summary_zh": "我们针对商业交易、许可、融资及上市前风险评估开展商标资产核查，包括权属、状态、保护范围和潜在争议，识别缺漏并提出纠正建议。",
+      "body_zh": "<p>我们针对商业交易、许可、融资及上市前风险评估开展商标资产核查，包括权属、状态、保护范围和潜在争议，识别缺漏并提出纠正建议。</p>"
+    },
+    {
+      "id": 151,
+      "slug": "tracking-out-of-control-trademarks",
+      "title": "Trademark Portfolio Audit & Recovery",
+      "category": "portfolio",
+      "summary": "We identify missing records, ownership inconsistencies, missed deadlines and abnormal application or registration statuses.",
+      "image": "uploads/20201106134059.jpg",
+      "featured": false,
+      "sort": 20,
+      "body": "<p>We identify missing records, ownership inconsistencies, missed deadlines and abnormal application or registration statuses. We verify records with local professionals and assess corrective or recovery options where legally available. Recovery is not guaranteed.</p>",
+      "title_zh": "商标资产审计及权利恢复",
+      "summary_zh": "我们排查档案缺漏、权属不一致、期限遗漏及申请或注册异常状态，与当地专业人士核实档案，并在法律允许的情况下评估纠正或恢复方案。",
+      "body_zh": "<p>我们排查档案缺漏、权属不一致、期限遗漏及申请或注册异常状态，与当地专业人士核实档案，并在法律允许的情况下评估纠正或恢复方案。不保证权利恢复结果。</p>"
+    },
+    {
+      "id": 133,
+      "slug": "trademark-watch-and-maintenance",
+      "title": "Trademark Watching",
+      "category": "enforcement",
+      "summary": "Monitoring third-party trademark applications and marketplace use helps identify potentially bad-faith filings and infringement early.",
+      "image": "uploads/20201106132523.jpg",
+      "featured": false,
+      "sort": 21,
+      "body": "<p>Trademark registration is an important part of a company’s brand protection strategy. Monitoring third-party trademark applications and marketplace use helps identify potentially bad-faith filings and infringement early. We offer global trademark monitoring, analysis of findings, risk alerts, and guidance on next steps.</p>",
+      "title_zh": "商标监测",
+      "summary_zh": "监测第三方商标申请及市场使用情况，有助于及早发现潜在的恶意抢注和侵权行为。",
+      "body_zh": "<p>商标注册是企业品牌保护策略的重要组成部分。监测第三方商标申请及市场使用情况，有助于及早发现潜在的恶意抢注和侵权行为。我们提供全球商标监测、监测结果分析、风险提示及后续应对建议。</p>"
+    },
+    {
+      "id": 147,
+      "slug": "trademark-infringement-investigation",
+      "title": "Trademark Infringement Investigation",
+      "category": "enforcement",
+      "summary": "We investigate suspected trademark infringement, identify relevant parties and channels, collect available evidence and assess practical next steps with local professionals.",
+      "image": "uploads/20201106133905.jpg",
+      "featured": false,
+      "sort": 22,
+      "body": "<p>We investigate suspected trademark infringement, identify relevant parties and channels, collect available evidence and assess practical next steps with local professionals. Investigations may support warning letters, platform complaints, negotiations or legal proceedings.</p>",
+      "title_zh": "商标侵权调查",
+      "summary_zh": "我们调查涉嫌商标侵权的行为，识别相关主体及渠道，收集可获得的证据，并与当地专业人士评估后续措施。",
+      "body_zh": "<p>我们调查涉嫌商标侵权的行为，识别相关主体及渠道，收集可获得的证据，并与当地专业人士评估后续措施。调查可为警告函、平台投诉、谈判或法律程序提供支持。</p>"
+    },
+    {
+      "id": 156,
+      "slug": "online-brand-monitoring-and-enforcement",
+      "title": "Online Brand Monitoring & Enforcement",
+      "title_zh": "全球数字平台监测与市场净化",
+      "category": "enforcement",
+      "featured": true,
+      "summary": "We monitor agreed e-commerce marketplaces, social media, app stores, search engines and websites for potentially infringing listings, imitation apps and impersonating accounts. We verify findings, preserve evidence, coordinate complaints and track outcomes. Coverage and frequency depend on agreed scope; enforcement outcomes cannot be guaranteed.",
+      "summary_zh": "我们针对约定的电商平台、社交媒体、应用商店、搜索引擎及网站开展监测，发现潜在侵权商品、仿冒应用及账号，核查线索、留存证据、协调投诉并跟进结果。监测范围和频率以委托约定为准，不保证维权结果。",
+      "body": "<p>We monitor agreed e-commerce marketplaces, social media, app stores, search engines and websites for potentially infringing listings, imitation apps and impersonating accounts. We verify findings, preserve evidence, coordinate complaints and track outcomes.</p><h3>How it works</h3><ol class=\"flow\"><li><span class=\"flow__n\">01</span><strong>Monitoring</strong><p>We monitor agreed platforms using agreed keywords and at the agreed frequency to identify suspected counterfeit listings, impersonating accounts, imitation apps and infringing website content.</p></li><li><span class=\"flow__n\">02</span><strong>Verification</strong><p>We review each finding against your rights and the agreed scope before any action is proposed.</p></li><li><span class=\"flow__n\">03</span><strong>Evidence Preservation</strong><p>We record links, screenshots, dates of discovery and available details about the parties involved.</p></li><li><span class=\"flow__n\">04</span><strong>Platform Complaints</strong><p>With your approval, we prepare proof of rights and supporting evidence in line with platform rules and help submit complaints where appropriate.</p></li><li><span class=\"flow__n\">05</span><strong>Reporting</strong><p>We report platform responses, requests for additional information and outcomes, and recommend next steps for unresolved findings.</p></li></ol><h3>Platforms</h3><p>Platforms may include Amazon, TikTok Shop, Google Play, App Store, Facebook, Instagram, YouTube, LinkedIn, X and independent websites. Coverage and monitoring frequency depend on the agreed scope.</p><p>We report platform responses and unresolved findings and recommend further steps. Removal, account suspension and other enforcement outcomes cannot be guaranteed.</p>",
+      "body_zh": "<p>我们针对约定的电商平台、社交媒体、应用商店、搜索引擎及网站开展监测，发现潜在侵权商品、仿冒应用及账号，核查线索、留存证据、协调投诉并跟进结果。</p><h3>服务流程</h3><ol class=\"flow\"><li><span class=\"flow__n\">01</span><strong>监测</strong><p>按照约定的平台、关键词及频率开展监测，发现疑似假冒商品、仿冒账号、仿冒应用及侵权网站内容。</p></li><li><span class=\"flow__n\">02</span><strong>核查</strong><p>在提出任何处置建议前，结合您的权利及约定范围逐一核查线索。</p></li><li><span class=\"flow__n\">03</span><strong>证据留存</strong><p>记录链接、截图、发现日期及相关主体的可获取信息。</p></li><li><span class=\"flow__n\">04</span><strong>平台投诉</strong><p>经您批准后，按照平台规则准备权利证明及证据材料，并在适当情况下协助提交投诉。</p></li><li><span class=\"flow__n\">05</span><strong>结果反馈</strong><p>反馈平台回复、补充材料要求及处理结果，并就未解决的线索提出后续建议。</p></li></ol><h3>覆盖平台</h3><p>可覆盖Amazon、TikTok Shop、Google Play、App Store、Facebook、Instagram、YouTube、LinkedIn、X及独立网站等。具体监测范围和频率以委托约定为准。</p><p>我们反馈平台处理结果及未解决线索，并提出后续建议。下架、封禁等处置结果不作保证。</p>",
+      "image": "uploads/20201106133838.jpg",
+      "ctaLabel": "Request a Brand Protection Consultation",
+      "ctaLabel_zh": "咨询品牌保护服务",
+      "sort": 23
+    },
+    {
+      "id": 146,
+      "slug": "trademark-custom-border-protection",
+      "title": "Customs Recordation & Border Enforcement",
+      "category": "enforcement",
+      "summary": "We assess customs protection options and coordinate recordal of eligible intellectual property rights, supporting documents and border enforcement measures against suspected counterfeit goods.",
+      "image": "uploads/20201106133838.jpg",
+      "featured": false,
+      "sort": 24,
+      "body": "<p>We assess customs protection options and coordinate recordal of eligible intellectual property rights, supporting documents and border enforcement measures against suspected counterfeit goods. Procedures and availability vary by jurisdiction.</p>",
+      "title_zh": "海关备案与边境执法",
+      "summary_zh": "我们评估海关保护方案，协调符合条件的知识产权备案、证明文件准备及针对涉嫌假冒商品的边境执法措施。",
+      "body_zh": "<p>我们评估海关保护方案，协调符合条件的知识产权备案、证明文件准备及针对涉嫌假冒商品的边境执法措施。具体程序及适用条件因司法辖区而异。</p>"
+    },
+    {
+      "id": 153,
+      "slug": "domain-name-dispute",
+      "title": "Domain Name Dispute Resolution",
+      "category": "enforcement",
+      "summary": "We investigate potentially abusive domain registrations, assess options and coordinate negotiations or complaints under applicable dispute resolution rules, seeking transfer or cancellation where appropriate.",
+      "image": "uploads/20201106134144.jpg",
+      "featured": false,
+      "sort": 25,
+      "body": "<p>We investigate potentially abusive domain registrations, assess options and coordinate negotiations or complaints under applicable dispute resolution rules, seeking transfer or cancellation where appropriate.</p><h3>What we help with</h3><ul><li>Investigating the ownership and use of the domain name</li><li>Assessing options, such as negotiation, acquisition, a complaint under the applicable dispute policy (e.g., UDRP) or court action</li><li>Coordinating complaints and negotiations with specialists</li><li>Seeking transfer or cancellation where appropriate</li></ul><p>Outcomes depend on the applicable rules and the decision-maker.</p>",
+      "title_zh": "域名争议解决",
+      "summary_zh": "我们调查潜在恶意域名注册，评估应对方案，并协调谈判或依据适用争议规则提出投诉，视情况争取域名转移或注销。",
+      "body_zh": "<p>我们调查潜在恶意域名注册，评估应对方案，并协调谈判或依据适用争议规则提出投诉，视情况争取域名转移或注销。</p><h3>服务内容</h3><ul><li>调查域名的注册人及使用情况</li><li>评估应对方案，如谈判、收购、依据适用争议政策（如UDRP）投诉或提起诉讼</li><li>协调专业人士办理投诉及谈判</li><li>视情况争取域名转移或注销</li></ul><p>处理结果取决于适用规则及裁决机构。</p>"
+    },
+    {
+      "id": 152,
+      "slug": "copyright-protection",
+      "title": "Copyright Registration & Protection",
+      "category": "copyright",
+      "summary": "We assist businesses and creators with copyright registration, ownership documentation and copyright protection for eligible software, games, audiovisual works, artwork and other creative works.",
+      "image": "uploads/20201106134122.jpg",
+      "featured": false,
+      "sort": 26,
+      "body": "<p>We assist businesses and creators with copyright registration, ownership documentation and copyright protection for eligible software, games, audiovisual works, artwork and other creative works.</p><p>We coordinate supporting materials, infringement investigations and online complaints based on applicable jurisdiction and platform requirements.</p>",
+      "title_zh": "版权登记与保护",
+      "summary_zh": "我们协助企业及创作者就符合条件的软件、游戏、视听作品、美术作品及其他创意作品办理版权登记、权属文件管理及版权保护。",
+      "body_zh": "<p>我们协助企业及创作者就符合条件的软件、游戏、视听作品、美术作品及其他创意作品办理版权登记、权属文件管理及版权保护。</p><p>我们根据适用司法辖区及平台要求协调证明材料、侵权调查及网络投诉。</p>"
+    }
+  ],
+  "team": [
+    {
+      "id": 796,
+      "legacyIds": [
+        768,
+        796
+      ],
+      "slug": "tao-wang",
+      "name": "Tao Wang",
+      "role": "Founder & Principal Consultant",
+      "region": "United States",
+      "image": "uploads/20201106112852.jpg",
+      "featured": true,
+      "sort": 0,
+      "coords": [
+        -73.62,
+        41.03
+      ],
+      "mapLabel": "Greenwich, CT",
+      "bio": "<p>Tao Wang founded TMSG in 2016. Before founding the company, he worked at GE Global Patent Operation and led the overseas business department of an established Chinese IP services firm for ten years. He specializes in international trademark strategy, protection, dispute resolution and settlement negotiations. He holds an LL.M. in Economic Law from Renmin University of China and a Bachelor of Laws from Beijing International Studies University.</p>",
+      "role_zh": "创始人兼首席顾问",
+      "region_zh": "美国",
+      "mapLabel_zh": "康涅狄格州格林威治",
+      "bio_zh": "<p>汪涛于2016年创立TMSG。此前曾任职于GE全球专利业务部门，并在中国一家知名知识产权服务机构担任海外业务部门负责人十年。他专注于国际商标布局、保护、争议解决及和解谈判，拥有中国人民大学经济法硕士及北京第二外国语学院法学学士学位。</p>",
+      "group": "team",
+      "draft": false,
+      "name_zh": "汪涛",
+      "homeBlurb": "Tao Wang advises on global trademark strategy and coordinates key matters.",
+      "homeBlurb_zh": "汪涛负责全球商标策略咨询并统筹重点案件。",
+      "expertise": "International trademark strategy, protection, dispute resolution and settlement negotiations.",
+      "expertise_zh": "国际商标布局与保护、争议解决及和解谈判。"
+    },
+    {
+      "id": 900,
+      "slug": "susie-huang",
+      "name": "Susie Huang",
+      "role": "Head of IP Operations",
+      "role_zh": "知识产权运营负责人",
+      "image": "uploads/team/susie-huang.png",
+      "expertise": "More than 10 years in legal operations management, cross-functional IP team leadership, IP asset and process optimization, and digital IP operations and workflow improvement.",
+      "expertise_zh": "10年以上法律运营管理经验；跨部门知识产权团队管理；知识产权资产及流程优化；数字化运营与流程改进。",
+      "bio": "<p>Susie has more than 10 years of experience in legal operations and IP services. She leads cross-functional IP teams and oversees daily operations, project delivery, and workflow management. She monitors and maintains the company’s IP records and uses IP management systems, specialist databases, and digital tools to improve workflows and operational efficiency. Her experience in team leadership, project coordination, and IP operations supports the company’s delivery of IP services.</p>",
+      "bio_zh": "<p>知识产权运营负责人。拥有10年以上法律运营及知识产权服务经验，负责跨部门团队管理、日常运营、项目执行、知识产权档案及数字化流程优化。</p>",
+      "group": "team",
+      "featured": true,
+      "draft": false,
+      "region": "United States",
+      "region_zh": "美国",
+      "coords": null,
+      "homeBlurb": "Susie Huang oversees IP project operations and coordinates cross-border case workflows.",
+      "homeBlurb_zh": "Susie Huang负责知识产权项目运营，统筹跨境案件流程。",
+      "sort": 1
+    },
+    {
+      "id": 901,
+      "slug": "lixian-lu",
+      "name": "Lixian Lu",
+      "role": "Trademark Specialist",
+      "role_zh": "商标专员",
+      "image": "uploads/team/lixian-lu.jpg",
+      "expertise": "Six or more years in the IP industry, global trademark and patent services, end-to-end project and case management, and coordination between clients and legal teams.",
+      "expertise_zh": "6年以上知识产权行业经验；全球商标及专利服务；项目及案件全流程管理；客户与法律团队之间的沟通协调。",
+      "bio": "<p>Lixian previously worked at Ernst & Young in Guangzhou. She has six years of IP industry experience and manages trademark, patent, and other IP projects from start to finish. She tracks progress, coordinates with internal and specialist teams, and provides timely and accurate updates to clients. She also assists the Operations Director with project planning, resource coordination, and daily operations, translating client needs into project tasks and supporting the legal team throughout each matter.</p>",
+      "bio_zh": "<p>商标专员。曾任职于安永广州办公室，负责商标、专利及其他知识产权项目的进度跟踪、团队协调和客户沟通，协助运营负责人进行项目管理。</p>",
+      "group": "team",
+      "featured": false,
+      "draft": false,
+      "region": "",
+      "region_zh": "",
+      "coords": null,
+      "sort": 2
+    },
+    {
+      "id": 904,
+      "slug": "wei-wan",
+      "name": "Wei Wan",
+      "role": "IP Procedures Assistant",
+      "role_zh": "知识产权流程助理",
+      "image": "uploads/team/wei-wan.jpg",
+      "expertise": "Trademark case management, coordination with agents and procedural support, case and deadline tracking, and trademark searches and analysis.",
+      "expertise_zh": "商标案件管理；代理机构协调及程序支持；案件及期限跟踪；商标检索与分析。",
+      "bio": "<p>Wei joined the team in 2019 and specializes in procedural support for trademark matters. She coordinates with domestic and overseas agents, tracks case progress, maintains case records, and monitors statutory and internal deadlines, including issuing reminders. She also conducts trademark searches and analysis and provides ongoing support with case workflows and deadlines.</p>",
+      "bio_zh": "<p>知识产权流程助理。2019年加入团队，负责商标案件流程、国内外代理协调、档案维护、期限监控及商标检索分析。</p>",
+      "group": "team",
+      "featured": false,
+      "draft": false,
+      "region": "",
+      "region_zh": "",
+      "coords": null,
+      "sort": 3
+    },
+    {
+      "id": 902,
+      "slug": "ronger-su",
+      "name": "Ronger Su",
+      "role": "Trademark Specialist",
+      "role_zh": "商标专员",
+      "image": "uploads/team/ronger-su.png",
+      "expertise": "Legal research and analysis, trademark searches and IP support, case tracking and coordination, and legal document preparation.",
+      "expertise_zh": "法律研究与分析；商标检索及知识产权支持；案件跟踪与协调；法律文件准备。",
+      "bio": "<p>Ronger graduated from East China University of Political Science and Law and joined the team in 2026. She holds a legal professional qualification certificate and has practical experience in law firms and corporate legal departments. Her work includes legal research, case analysis, trademark searches and analysis, tracking IP matters, and assisting with legal documents for trademark, patent, and other IP matters.</p>",
+      "bio_zh": "<p>商标专员。毕业于华东政法大学，持有法律职业资格证书，具有律所及企业法务实践经验，负责商标检索、法律分析、案件跟进及文件支持。</p>",
+      "group": "team",
+      "featured": false,
+      "draft": false,
+      "region": "",
+      "region_zh": "",
+      "coords": null,
+      "sort": 4
+    },
+    {
+      "id": 903,
+      "slug": "shishi-wu",
+      "name": "Shishi Wu",
+      "role": "Trademark Specialist",
+      "role_zh": "商标专员",
+      "image": "uploads/team/shishi-wu.jpg",
+      "expertise": "IP law, trademark case tracking and management, trademark searches and legal analysis, and IP service and client support.",
+      "expertise_zh": "知识产权法；商标案件跟踪与管理；商标检索及法律分析；知识产权服务及客户支持。",
+      "bio": "<p>Shishi graduated from Southwest University of Political Science and Law with a major in intellectual property. She joined the team in 2026 and supports trademark case management and legal analysis. She assists with trademark applications, searches, and case tracking, with an emphasis on accurate analysis and consistent case handling procedures.</p>",
+      "bio_zh": "<p>商标专员。毕业于西南政法大学知识产权专业，负责商标案件跟进、申请、检索及法律分析支持。</p>",
+      "group": "team",
+      "featured": false,
+      "draft": false,
+      "region": "",
+      "region_zh": "",
+      "coords": null,
+      "sort": 5
+    },
+    {
+      "id": 905,
+      "slug": "zhou-yaling",
+      "name": "Zhou Yaling",
+      "role": "Attorney",
+      "role_zh": "律师",
+      "image": "uploads/team/zhou-yaling-portrait.jpg",
+      "expertise": "Cross-border intellectual property protection, trademark strategy, anti-counterfeiting and dispute resolution.",
+      "expertise_zh": "跨境知识产权保护；商标布局；打假维权；争议解决。",
+      "bio": "<p>Zhou focuses on cross-border intellectual property protection, trademark strategy, anti-counterfeiting and dispute resolution. Her experience includes assisting international businesses with IP matters in China and Chinese businesses with overseas IP protection. She holds an LL.M. from the University of Connecticut School of Law and a Bachelor of Laws from China University of Political Science and Law.</p>",
+      "bio_zh": "<p>周律师专注于跨境知识产权保护、商标布局、打假维权及争议解决，具有协助国际企业处理中国知识产权事务及协助中国企业开展海外知识产权保护的经验。拥有康涅狄格大学法学院法学硕士及中国政法大学法学学士学位。</p>",
+      "group": "team",
+      "featured": false,
+      "draft": false,
+      "region": "United States",
+      "region_zh": "美国",
+      "coords": null,
+      "name_zh": "周亚玲",
+      "sort": 6
+    },
+    {
+      "id": 906,
+      "slug": "xinyu-zhang",
+      "name": "Xinyu Zhang, Ph.D.",
+      "name_zh": "张新宇博士",
+      "role": "U.S. Patent Agent",
+      "role_zh": "美国专利代理人",
+      "image": "uploads/team/xinyu-zhang.jpg",
+      "expertise": "Intellectual property, artificial intelligence, machine learning, bioinformatics and computational biology.",
+      "expertise_zh": "知识产权；人工智能；机器学习；生物信息学；计算生物学。",
+      "bio": "<p>USPTO registration no. 83,930</p><p>Dr. Xinyu Zhang is a U.S. registered patent agent and former research scientist at Yale University. His professional expertise spans intellectual property, artificial intelligence, machine learning, bioinformatics and computational biology.</p><p>With his interdisciplinary background in science, technology and intellectual property, Dr. Zhang brings technical expertise to patent protection and intellectual property matters, particularly in emerging technology fields.</p><p>He holds a Ph.D. in Bioinformatics from Tsinghua University, a master’s degree in Biology from the Chinese Academy of Sciences, and a bachelor’s degree in Biochemistry from Shandong University.</p>",
+      "bio_zh": "<p>美国专利商标局注册号：83,930</p><p>张新宇博士为美国注册专利代理人，曾任耶鲁大学研究科学家，专业领域涵盖知识产权、人工智能、机器学习、生物信息学及计算生物学。</p><p>凭借其在科学技术与知识产权领域的跨学科专业背景，张博士在专利保护及知识产权事务方面具备专业技术优势，尤其是在新兴技术领域。</p><p>张博士拥有清华大学生物信息学博士学位、中国科学院生物学硕士学位及山东大学生物化学学士学位。</p>",
+      "group": "team",
+      "featured": false,
+      "draft": false,
+      "region": "United States",
+      "region_zh": "美国",
+      "coords": null,
+      "sort": 7
+    },
+    {
+      "id": 798,
+      "legacyIds": [
+        805,
+        798
+      ],
+      "slug": "mohan-kodivel",
+      "name": "Mohan Kodivel",
+      "role": "IP Consultant",
+      "region": "Malaysia",
+      "image": "uploads/20210204113201.jpg",
+      "featured": false,
+      "sort": 8,
+      "coords": [
+        101.69,
+        3.14
+      ],
+      "mapLabel": "Malaysia",
+      "bio": "<p>Mohan Kodivel has accumulated 20 years of solid experience in the Intellectual Property field and has gained extensive experience in the preparation and prosecution of patent applications as well as in providing advisory and consulting expertise in a wide range of Strategic Intellectual Property related matters including IP monetisation, commercialisation, innovation and technology transfer.</p><p>Upon graduating from Nottingham Trent University, United Kingdom in 1996, Mohan started his career with a reputed legal firm. He went on to head the patent department in yet another two reputed organization in Malaysia.</p><p>Over the years, he has successfully built an excellent rapport with the Malaysian Patent Office and is familiar with foreign prosecutions especially the PCT route and US and European applications. He also has extensive collaborations with patent counsels worldwide. He is able to identify and analyze Intellectual Property concerns and can effectively communicate analysis and conclusions to clients.</p><p>Mr. Mohan continues to have a key involvement in the development of Intellectual Property locally and worldwide and has actively been a speaker at various talks and seminars organized by the government and commercial organizations in Malaysia and also been a judge for several inventions competitions held here. He also sits on a few industry advisory panels including the SME Corp Panel for Entrepreneurship and the Scientific and Economic Council for Malaysia Rubber Board.</p><p>He is also the Vice President of the Malaysian Association for Creativity and Innovation (MACRI), Council Member of the ASEAN India Business Council (AIBC).</p><p>In 2013, Mr. Mohan was awarded as Best Patent Agent for year 2012 by Intellectual Property Corporation of Malaysia (MyIPO).</p>",
+      "role_zh": "知识产权顾问",
+      "region_zh": "马来西亚",
+      "mapLabel_zh": "马来西亚",
+      "bio_zh": "<p>Mohan Kodivel 在知识产权领域拥有20年扎实经验，在专利申请的撰写与审查答复方面经验丰富，并在知识产权货币化、商业化、创新和技术转让等广泛的战略性知识产权事务中提供咨询服务。</p><p>1996年毕业于英国诺丁汉特伦特大学后，Mohan 在一家知名律师事务所开始了职业生涯，随后又在马来西亚另外两家知名机构担任专利部门负责人。</p><p>多年来，他与马来西亚专利局建立了良好的关系，熟悉外国申请程序，特别是 PCT 途径以及美国和欧洲申请。他还与全球各地的专利律师有广泛合作。他能够识别和分析知识产权问题，并有效地向客户传达分析结果和结论。</p><p>Mohan 先生持续深度参与马来西亚本地及全球知识产权的发展，积极在马来西亚政府和商业机构举办的各类讲座和研讨会上发表演讲，并多次担任当地发明竞赛的评委。他还担任多个行业咨询委员会成员，包括马来西亚中小企业机构（SME Corp）创业委员会以及马来西亚橡胶局科学与经济理事会。</p><p>他还担任马来西亚创意与创新协会（MACRI）副会长、东盟-印度商业理事会（AIBC）理事。</p><p>2013年，Mohan 先生荣获马来西亚知识产权局（MyIPO）颁发的2012年度\"最佳专利代理人\"奖。</p>",
+      "group": "partner",
+      "draft": false
+    },
+    {
+      "id": 799,
+      "legacyIds": [
+        806,
+        799
+      ],
+      "slug": "oscar-mago-carranza",
+      "name": "Oscar Mago Carranza",
+      "role": "Attorney at Law",
+      "region": "Peru",
+      "image": "uploads/20210204114040.jpg",
+      "featured": false,
+      "sort": 9,
+      "coords": [
+        -77.04,
+        -12.05
+      ],
+      "mapLabel": "Peru",
+      "bio": "<p>Born in Lima in 1967. Lawyer graduated from the Universidad de Lima in 1991 and a member of the Lima Bar Association since 1993. He attended postgraduate school at the International Development Law Institute in Rome, Italy (1998), where he studied Corporate Law. He also studied Intellectual Property and Competition Law at the universities of Salamanca, Spain (1999) and Buenos Aires, Argentina (2002), and advanced studies in negotiation by CMI from Harvard University (1998).<br></p><p>He is an extrajudicial conciliator accredited by the Ministry of Justice of Peru (1999). He holds a Master′s degree in Economic Criminal Law from the Universidad Inca Garcilaso de la Vega (1997), a Master’s degree in Business Law from the Universidad San Martín de Porres (2001), and a specialist diploma in Intellectual Property from Colegio de Abogados de Lima (Lima Bar Association, 2000). He specialised in management and organization at ESAN - College of Business Administration.</p><p>He has published several articles and essays on corporate law, industrial property and negotiation matters, and has been published in prestigious local and international journals and newspapers, including \"El Peruano\".</p><p>He has more than 25 years of experience working in the field of Industrial Property and has successfully handled matters in the areas of unfair competition, infringement of trade mark and patent rights and criminal prosecutions for trade mark counterfeiting, seizing thousands of counterfeit goods, which estimated values, reach several millions of dollars.</p><p>Among these processes, in the late 90s he headed an intervention to the markets of Tacna for selling counterfeit products bearing the mark \"NIKE,\" wherein the seized merchandise was more than 5 tons of counterfeit clothing.</p><p>He is a founding partner and CEO of OMC ABOGADOS &amp; CONSULTORES since 2005.</p>",
+      "role_zh": "执业律师",
+      "region_zh": "秘鲁",
+      "mapLabel_zh": "秘鲁",
+      "bio_zh": "<p>1967年出生于利马。1991年毕业于利马大学法律专业，自1993年起成为利马律师协会会员。1998年，他在意大利罗马的国际发展法研究所攻读研究生课程，学习公司法；还曾在西班牙萨拉曼卡大学（1999年）和阿根廷布宜诺斯艾利斯大学（2002年）学习知识产权法和竞争法，并于1998年参加哈佛大学 CMI 谈判高级课程。</p><p>他是经秘鲁司法部认证的诉讼外调解员（1999年）。他拥有印卡·加西拉索·德拉维加大学经济刑法硕士学位（1997年）、圣马丁·德波雷斯大学商法硕士学位（2001年），以及利马律师协会颁发的知识产权专业文凭（2000年）。他还在 ESAN 工商管理学院进修管理与组织课程。</p><p>他发表了多篇关于公司法、工业产权和谈判事务的文章和论文，刊登于包括《El Peruano》在内的国内外知名期刊和报纸。</p><p>他在工业产权领域拥有超过25年的工作经验，成功处理了不正当竞争、商标和专利侵权以及商标假冒刑事诉讼等事务，查扣了数以千计的假冒商品，估值高达数百万美元。</p><p>其中，20世纪90年代末，他曾领导对塔克纳市场销售带有\"NIKE\"商标的假冒产品的执法行动，查扣假冒服装超过5吨。</p><p>自2005年起，他担任 OMC ABOGADOS &amp; CONSULTORES 的创始合伙人兼首席执行官。</p>",
+      "group": "partner",
+      "draft": false
+    },
+    {
+      "id": 800,
+      "legacyIds": [
+        800
+      ],
+      "slug": "marinos-cleanthous",
+      "name": "Marinos Cleanthous",
+      "role": "IP Attorney",
+      "region": "Cyprus",
+      "image": "uploads/team/marinos-cleanthous.jpg",
+      "featured": false,
+      "sort": 10,
+      "coords": [
+        33.38,
+        35.19
+      ],
+      "mapLabel": "Cyprus",
+      "bio": "<p>Marinos Cleanthous graduated from Thessaloniki University (LLB) and obtained his LLM from University of Leicester.<br></p><p>He is a PhD researcher student at the European University of Cyprus (His research area covers European Intellectual Property Law).</p><p>He is an intellectual property attorney since 2005. He is appointed by the Ministry of Councils of the Government of Cyprus at the Cyprus Intellectual Property Committee.</p><p>During the last years he also worked as a part-time lecturer at the University of Nicosia and the University of Central Lancashire (Cyprus). He participated in many legal conferences (in Cyprus and abroad) and he gave presentations for Cyprus intellectual property law issues at the University of London and the University of Dublin.</p><p>He is member of Cyprus Bar Association, International Trademark Association (INTA), AIPPI, PTMG, the Silicon Valley Law Association and the International Association for Artificial Intelligence and Law (IAAIL).</p><p>Marinos Cleanthous is the former advisor for social media issues of the President of the House of the Representatives (2010-2011).</p>",
+      "role_zh": "知识产权律师",
+      "region_zh": "塞浦路斯",
+      "mapLabel_zh": "塞浦路斯",
+      "bio_zh": "<p>Marinos Cleanthous 毕业于塞萨洛尼基大学（法学学士），并获得莱斯特大学法学硕士学位。</p><p>他是塞浦路斯欧洲大学的博士研究生（研究方向为欧洲知识产权法）。</p><p>自2005年起担任知识产权律师。他由塞浦路斯政府部长会议任命为塞浦路斯知识产权委员会成员。</p><p>近年来，他还在尼科西亚大学和中央兰开夏大学（塞浦路斯校区）担任兼职讲师。他参加了塞浦路斯国内外的许多法律会议，并在伦敦大学和都柏林大学就塞浦路斯知识产权法问题作过报告。</p><p>他是塞浦路斯律师协会、国际商标协会（INTA）、国际保护知识产权协会（AIPPI）、PTMG、硅谷法律协会以及国际人工智能与法律协会（IAAIL）的会员。</p><p>Marinos Cleanthous 曾担任塞浦路斯众议院议长的社交媒体事务顾问（2010—2011年）。</p>",
+      "group": "partner",
+      "draft": false
+    },
+    {
+      "id": 801,
+      "legacyIds": [
+        801
+      ],
+      "slug": "mizumura-kahori",
+      "name": "Mizumura Kahori",
+      "role": "IP Specialist",
+      "region": "Japan",
+      "image": "uploads/20210204132035.jpg",
+      "featured": false,
+      "sort": 11,
+      "coords": [
+        139.69,
+        35.68
+      ],
+      "mapLabel": "Japan",
+      "bio": "<p>Practice Area</p><p>Design, Trademark, Copyright</p><p>Education</p><p>1999 Bachelor of Law, Meiji University, Japan</p><p>Experience</p><p>1999-2013 A patent firm in Tokyo</p><p>2014. 09-TRY International IP Service Co., Ltd.</p><p>2014. 11- TRY International IP LAW FIRM</p><p><strong>Profile</strong></p><p>Ms. Mizumura Kahori has been engaged in intellectual property-related work at a patent firm in Tokyo for 14 years.</p><p>She is mainly responsible for the investigation, application, OA, reexamination of Japanese design and trademark. She passed the Japanese patent attorney examination in 2008.</p>",
+      "role_zh": "知识产权专家",
+      "region_zh": "日本",
+      "mapLabel_zh": "日本",
+      "bio_zh": "<p><strong>执业领域</strong></p><p>外观设计、商标、著作权</p><p><strong>教育背景</strong></p><p>1999年 日本明治大学 法学学士</p><p><strong>工作经历</strong></p><p>1999—2013年 东京某专利事务所</p><p>2014年9月起 TRY International IP Service Co., Ltd.</p><p>2014年11月起 TRY International IP LAW FIRM</p><p><strong>个人简介</strong></p><p>Mizumura Kahori 女士曾在东京一家专利事务所从事知识产权相关工作14年。</p><p>她主要负责日本外观设计和商标的调查、申请、审查意见答复及复审工作，并于2008年通过日本专利代理人（弁理士）考试。</p>",
+      "group": "partner",
+      "draft": false
+    },
+    {
+      "id": 802,
+      "legacyIds": [
+        802
+      ],
+      "slug": "rajan-ailavadi",
+      "name": "Rajan Ailavadi",
+      "role": "Patent & Trademark Attorney",
+      "region": "India",
+      "image": "uploads/20210309140346.jpg",
+      "featured": false,
+      "sort": 12,
+      "coords": [
+        77.21,
+        28.61
+      ],
+      "mapLabel": "India",
+      "bio": "<p><strong>Experience</strong></p><p>- Founder – CIP LEGIT; founded CIP LEGIT in July 2012;</p><p>- Advisor / Mentor – IP with Phoenix GBA, an investment fund;</p><p>- Senior Member [Managing Associate] – Law Firm of Remfry &amp; Sagar from October 2004 to July 2012, as Registered Patent Agent and Attorney;</p><p>- Project Officer / Faculty at various Research and Academic Institutes – from August 2000 to September 2004.</p><p><strong>Educational Qualification</strong></p><p>- B.Tech - Bachelor of Technology [1994-1998]</p><p>- M.Tech - Masters of Technology [1998-2000]</p><p>- Qualified and Registered Patent Agent</p><p>- LLb – Bachelor of Law [2006-2009]</p><p>- Registered Attorney</p><p>- Senior Management Programme [2009-2010];</p><p>Rajan is a proficient patent attorney with over 20 years of research and legal experience dealing with technology and intellectual property matters. Apart from attending Domestic and International Intellectual Property conferences and being an invited speaker at various Domestic and International forum like ASPI, France; South-East Asia Exchange Summit, Singapore; and on client requests in Germany, China, Japan, and has handled extensive client discussions in India, Germany, China, Japan and other countries advising clients on the nuances of Indian Patent and Trademark prosecution and enforcement of IP rights.</p><p>He has successfully handled numerous IP matters (prosecution as well as opposition ) of several Indian and International Companies in their Mechanical, Electrical, Electronics &amp; Telecommunication field. </p><p>Rajan has worked in various Research Institute of International repute eg., State Universities and Indian Institute of Technology, Kharagpur, India. He was associated with one of the oldest and largest IP law firm in India, as Managing Associate, before establishing and pursuing his entrepreneurial venture CIP LEGIT.</p><p>Rajan received his Bachelors of Laws from University of Delhi, India and his Senior Management Programme [SMP] from Indian Institute of Management Calcutta, India. He also holds Bachelor of Technology and Masters of Technology with focus on Mechanical Engineering. He is admitted to practice before the Patent Office, Trade Marks Registry, &amp; Intellectual Property Appellate Board, as well as Courts in India.</p>",
+      "role_zh": "专利商标律师",
+      "region_zh": "印度",
+      "mapLabel_zh": "印度",
+      "bio_zh": "<p><strong>工作经历</strong></p><p>- 创始人 – CIP LEGIT；于2012年7月创立 CIP LEGIT；</p><p>- 投资基金 Phoenix GBA 的知识产权顾问/导师；</p><p>- 2004年10月至2012年7月任 Remfry &amp; Sagar 律师事务所高级成员（Managing Associate），担任注册专利代理人及律师；</p><p>- 2000年8月至2004年9月在多家研究和学术机构担任项目官员/教员。</p><p><strong>教育资质</strong></p><p>- 技术学士（B.Tech）[1994-1998]</p><p>- 技术硕士（M.Tech）[1998-2000]</p><p>- 合格注册专利代理人</p><p>- 法学学士（LLB）[2006-2009]</p><p>- 注册律师</p><p>- 高级管理课程 [2009-2010]</p><p>Rajan 是一位资深专利律师，在技术和知识产权事务方面拥有超过20年的研究和法律经验。他经常出席国内外知识产权会议，曾受邀在法国 ASPI、新加坡东南亚交流峰会等国内外论坛上发言，并应客户要求赴德国、中国、日本交流；他在印度、德国、中国、日本等国与客户进行深入讨论，就印度专利和商标审查程序以及知识产权执法的细节为客户提供建议。</p><p>他成功代理了多家印度及国际公司在机械、电气、电子与电信领域的大量知识产权事务（包括审查程序和异议）。</p><p>Rajan 曾在多所国际知名研究机构工作，例如多所邦立大学以及印度理工学院克勒格布尔分校。在创立并经营 CIP LEGIT 之前，他曾在印度历史最悠久、规模最大的知识产权律师事务所之一担任 Managing Associate。</p><p>Rajan 在印度德里大学获得法学学士学位，并在印度管理学院加尔各答分校完成高级管理课程（SMP）。他还拥有机械工程方向的技术学士和技术硕士学位。他具备在印度专利局、商标注册处、知识产权上诉委员会以及印度各级法院执业的资格。</p>",
+      "group": "partner",
+      "draft": false
+    },
+    {
+      "id": 803,
+      "legacyIds": [
+        803
+      ],
+      "slug": "emirsyah-dinar",
+      "name": "Emirsyah Dinar",
+      "role": "Managing Partner",
+      "region": "Indonesia · Timor-Leste",
+      "image": "uploads/20210309140549.png",
+      "featured": false,
+      "sort": 13,
+      "coords": [
+        106.85,
+        -6.21
+      ],
+      "mapLabel": "Indonesia",
+      "bio": "<p>Emirsyah Dinar received his degree in Commerce from Victoria University of Wellington (New Zealand) and later obtained his law degree from Gadjah Mada University (Indonesia) where he focused on Intellectual Property. His thesis discussed about the feasibility of the Indonesian Customs Recordal system to protect Trademark and Copyright owners in the country.</p><p>As the managing partner of AFFA Intellectual Property - Indonesia &amp; Timor Leste, Mr. Dinar manages approximately 60 members of the firm in various locations, such as Jakarta, Bandung, Bali, and Dili (Timor Leste). He has prosecuted various well-known Marks from around the world and assisted the clients to protect their Marks through various institutions, such as the Customs, IP Office, Board of Appeal, the Court of Commerce, and the Supreme Court. By percentage, 98% of Mr. Dinar’s clients are non-Indonesian and it is a testament of how well established the practice is for the last 22 years. </p><p>Apart from his duty to the firm, in the past few years Mr. Dinar has also served in various committee roles at the International Trademark Office, such as anti-counterfeiting committee and the young practitioner committee. Mr. Dinar is also a member of Australia-New Zealand Licensing Executive Society, the ASEAN IP Association, the European Communities Trademark Association.</p><p>Mr. Dinar has also spoken in various IP events around the world, such as Singapore, Japan, China, the United States, and is also a guest lecturer at various universities and polytechnics in Indonesia.</p>",
+      "role_zh": "管理合伙人",
+      "region_zh": "印度尼西亚 · 东帝汶",
+      "mapLabel_zh": "印度尼西亚",
+      "bio_zh": "<p>Emirsyah Dinar 在新西兰惠灵顿维多利亚大学获得商科学位，后在印度尼西亚加查马达大学获得法学学位，主攻知识产权方向。他的毕业论文探讨了印度尼西亚海关备案制度保护本国商标和著作权所有人的可行性。</p><p>作为 AFFA Intellectual Property（印度尼西亚及东帝汶）的管理合伙人，Dinar 先生管理着分布于雅加达、万隆、巴厘岛和帝力（东帝汶）等地的约60名员工。他为来自世界各地的众多知名商标代理审查事务，并协助客户通过海关、知识产权局、上诉委员会、商事法院和最高法院等多种渠道保护其商标。Dinar 先生98%的客户来自印度尼西亚以外，这充分证明了该所在过去22年间建立的良好声誉。</p><p>除所内职务外，近年来 Dinar 先生还在国际商标组织担任多个委员会职务，例如反假冒委员会和青年从业者委员会。他还是澳大利亚-新西兰许可贸易工作者协会、东盟知识产权协会以及欧洲共同体商标协会的会员。</p><p>Dinar 先生曾在新加坡、日本、中国、美国等世界各地的知识产权活动中发表演讲，并担任印度尼西亚多所大学和理工学院的客座讲师。</p>",
+      "group": "partner",
+      "draft": false
+    },
+    {
+      "id": 804,
+      "legacyIds": [
+        804
+      ],
+      "slug": "hau",
+      "name": "Hau",
+      "role": "Registered IP Attorney",
+      "region": "Vietnam",
+      "image": "uploads/20210309140718.png",
+      "featured": false,
+      "sort": 14,
+      "coords": [
+        105.85,
+        21.03
+      ],
+      "mapLabel": "Vietnam",
+      "bio": "<p>Hau has been practicing intellectual property law as a registered IP attorney and Attorney at law for 15 years, starting in a renowned UK firm in Vietnam before becoming Vietnam Country Manager and then Deputy Director of SE Asia of SCHMITT &amp; ORLOV. She is the official external IP expert of European IPR Helpdesk. She is also the IP Arbitrator at Vietnam Trader Arbitration Centre and the visiting IP professor at the Federal University of Toulouse Midi-Pyrénées.</p><p>Hau is seasoned in both contentious and non-contentious matters, and her practice concentrates on providing expert advice on both prosecution and enforcement of intellectual property rights in Vietnam and South East Asia. Apart from advising on portfolio management and general IP strategies, Hau has experiences in handling enforcement actions and IP disputes for local and international clients. </p><p>Hau has been praised by many international clients for her strategic and practical IP advice on trademark prosecution, enforcement, and contentious matters. In addition, Hau is known for her strong commercial perspective and ability to find creative solutions on intellectual IP matters. </p><p><strong>Professional experiences: </strong></p><p> Visiting professor at the Federal University of Toulouse Midi-Pyrénées </p><p> Arbitrator at Vietnam Traders Arbitration Center </p><p> Admitted to Ho Chi Minh city Bar Association </p><p> A registered IP Agent before Intellectual Property Office of Vietnam </p><p> Member of International Trademark Association (INTA) </p><p> Member of International Association for Protection of Intellectual Property (AIPPI) </p><p> Recognition: WTR 2020: WTR 2017-2018-2019: Legal 500, 2020 Asia IP </p><p> Ranking</p><p> Economic Law University, Master of Laws (LLM), commercial law </p><p> Ho Chi Minh City Of Economy, Bachelor of Laws (LL.B.), commercial law </p><p> University of Social Sciences and Humanities (Honors Bachelor); English </p><p> Literature </p>",
+      "role_zh": "注册知识产权律师",
+      "region_zh": "越南",
+      "mapLabel_zh": "越南",
+      "bio_zh": "<p>Hau 作为注册知识产权律师和执业律师从事知识产权法律工作已有15年。她最初在越南一家知名英国律师事务所执业，后担任 SCHMITT &amp; ORLOV 越南国家经理，继而出任该所东南亚区副总监。她是欧洲知识产权服务台（European IPR Helpdesk）的官方外部知识产权专家，同时担任越南商人仲裁中心知识产权仲裁员，以及图卢兹南部-比利牛斯联邦大学知识产权客座教授。</p><p>Hau 在诉讼与非诉事务方面均经验丰富，其业务专注于就越南及东南亚知识产权的确权和执法提供专业建议。除就组合管理和整体知识产权战略提供咨询外，Hau 还曾为本地及国际客户处理执法行动和知识产权争议。</p><p>Hau 就商标审查、执法和争议事务提供的战略性、务实的知识产权建议，赢得了众多国际客户的赞誉。此外，Hau 还以其敏锐的商业视角和为知识产权问题寻找创造性解决方案的能力而著称。</p><p><strong>专业经历：</strong></p><p>图卢兹南部-比利牛斯联邦大学客座教授</p><p>越南商人仲裁中心仲裁员</p><p>胡志明市律师协会会员</p><p>越南知识产权局注册知识产权代理人</p><p>国际商标协会（INTA）会员</p><p>国际保护知识产权协会（AIPPI）会员</p><p>荣誉：WTR 2020；WTR 2017-2018-2019；Legal 500；2020年 Asia IP 排名</p><p>经济法大学 法学硕士（LLM），商法方向</p><p>胡志明市经济大学 法学学士（LL.B.），商法方向</p><p>社会科学与人文大学 英国文学荣誉学士</p>",
+      "group": "partner",
+      "draft": false
+    },
+    {
+      "id": 907,
+      "slug": "leticia-salomoni",
+      "name": "Leticia Salomoni",
+      "name_zh": "莱蒂西亚·萨洛莫尼",
+      "role": "IP Attorney",
+      "role_zh": "知识产权律师",
+      "region": "Paraguay",
+      "region_zh": "巴拉圭",
+      "mapLabel": "Paraguay",
+      "mapLabel_zh": "巴拉圭",
+      "coords": [
+        -57.58,
+        -25.26
+      ],
+      "bio": "<p>Leticia was born in 1970 in Paraguay. She obtained the degree of Notary Public and Political Science in 2001, as well as her degree of Law at the University of the North. She began the practice as an investment expert in 1992 in ProParaguay (now Rediex). She joined an intellectual property law firm in 2000 and subsequently established the FERSA law firm with Sergio Fernández in May 2006. Leticia specializes in Intellectual Property Law. She speaks Spanish, English and French.</p>",
+      "bio_zh": "<p>莱蒂西亚 (Leticia) 于1970年出生于巴拉圭。她于2001年获得公证师和政治学学位，以及北方大学法学学位。她于1992年开始在ProParaguay（现为Rediex）担任投资专家。2000年加入一家知识产权律师事务所，随后于2006年5月与塞尔吉奥·费尔南德斯（Sergio Fernández）共同创立了FERSA律师事务所。莱蒂西亚专注于知识产权法，她精通西班牙语、英语和法语。</p>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 15,
+      "image": "uploads/team/partners/leticia-salomoni.jpg"
+    },
+    {
+      "id": 908,
+      "slug": "edwin-molino",
+      "name": "Edwin Molino",
+      "name_zh": "埃德温·莫利诺",
+      "role": "Managing Partner",
+      "role_zh": "管理合伙人",
+      "region": "Panama",
+      "region_zh": "巴拿马",
+      "mapLabel": "Panama",
+      "mapLabel_zh": "巴拿马",
+      "coords": [
+        -79.52,
+        8.98
+      ],
+      "bio": "<p>Edwin Molino obtained his degree in Law and Political Science from the University of Panama in 1991; In 1995 he completed postgraduate studies as a specialist in Procedural Law and in 1997 received a Master's degree in Procedural Law, both from the University of Panama.</p><p>Edwin works as Managing Partner of Jimenez, Molino y Moreno law firm and with his extensive experience advises the clients in the management of the portfolio of intellectual property rights at the regional level. He leads the International and Litigation Department.</p><p>He was a professor of Procedural Law at the University of Panama for more than a decade.</p><p>Edwin is a member of the NATIONAL COLLEGE OF LAWYERS OF PANAMA, in which he served as Secretary of Continuing Education.</p><p>He was president of the PANAMANIAN ASSOCIATION OF INTELLECTUAL PROPERTY LAW (APADEPI).</p><p>He was Substitute Magistrate of the Third Superior Court of Justice.</p><p>He was an integral part of the Drafting Commission of the Industrial Property Law of Panama and its regulations, and participated as a speaker in seminars and academic programs for its dissemination.</p><p>Edwin, as president of APADEPI, advised the Panamanian government in the negotiation of the Free Trade Agreement with the United States of America and has served as an expert on Intellectual Property in International Courts.</p><p>Edwin also belongs to various International Associations in which he actively participates and in which he has served with great success, being president of the Anti-Piracy and Intellectual Property Practice Committees in Latin America of the American Intellectual Property Law Association (AIPLA); He was president of the Panamanian group of the International Association for the Protection of Intellectual Property (AIPPI) and Panamanian Delegate to the Inter-American Association of Intellectual Property (ASIPI).</p><p>He has been a member of the INTERNATIONAL TRADEMARK ASSOCIATION since 1993, and since then has been selected in various committees, and is currently a member of the prestigious Anti-Piracy Committee.</p><p>He is the author of various articles in the area of Intellectual Property and Procedural Law, and has been a speaker at various national and international conferences and congresses.</p><p>Edwin is considered one of the benchmarks for Intellectual Property in Panama, according to various international publications, such as WTR Global Leaders, Chambers, Managing IP, Legal 500, Leaders League, WTR 1000, among others, in which he has been for years, and continuously and constantly, among the highest positions at the level of Panamanian professionals in the area.</p>",
+      "bio_zh": "<p>埃德温·莫利诺（Edwin Molino）于1991年获得巴拿马大学的法学和政治学学位；1995年，他完成了诉讼法领域的研究生课程，成为诉讼法专家，1997年获得巴拿马大学诉讼法硕士学位。</p><p>埃德温现任Jimenez, Molino y Moreno律师事务所的管理合伙人，凭借其丰富的经验，为客户在区域层面管理知识产权组合提供咨询。他主管国际和诉讼部门。</p><p>他曾在巴拿马大学担任诉讼法教授十余年。</p><p>埃德温是巴拿马国家律师协会的成员，曾担任该协会继续教育秘书。他还曾担任巴拿马知识产权法协会（APADEPI）的主席。</p><p>他曾任巴拿马第三高级法院的代理法官。他是巴拿马工业产权法及其相关法规的起草委员会成员，并作为演讲者参与了该法的研讨会和学术推广活动。</p><p>作为APADEPI主席，埃德温曾为巴拿马政府就与美国的自由贸易协定谈判提供咨询，并在国际法庭上担任知识产权专家。</p><p>埃德温还活跃于多个国际协会，并在其中取得了巨大的成就，曾任美国知识产权法协会（AIPLA）拉丁美洲反盗版和知识产权实践委员会主席；他还曾担任国际知识产权保护协会（AIPPI）巴拿马分会主席及美洲知识产权协会（ASIPI）巴拿马代表。</p><p>自1993年以来，他一直是国际商标协会（INTA）的成员，并被选入多个委员会，目前是该协会备受推崇的反盗版委员会的成员。</p><p>他撰写了多篇关于知识产权和诉讼法的文章，并多次在国内外会议和研讨会上发表演讲。</p><p>根据多家国际出版物的评估，如WTR Global Leaders、Chambers、Managing IP、Legal 500、Leaders League、WTR 1000等，埃德温多年一直是巴拿马知识产权领域的标杆人物，持续在巴拿马专业人士中位列前茅。</p>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 16,
+      "image": "uploads/team/partners/edwin-molino.jpg"
+    },
+    {
+      "id": 909,
+      "slug": "antonio-martinez-montesinos",
+      "name": "Antonio Martínez Montesinos",
+      "name_zh": "安东尼奥·马丁内斯·蒙特西诺斯",
+      "role": "IP Attorney",
+      "role_zh": "知识产权律师",
+      "region": "Ecuador",
+      "region_zh": "厄瓜多尔",
+      "mapLabel": "Ecuador",
+      "mapLabel_zh": "厄瓜多尔",
+      "coords": [
+        -78.47,
+        -0.18
+      ],
+      "bio": "<p>Dr. Antonio Martínez Montesinos bases his professional practice in the area of Intellectual Property, Competition Law and Corporate Law, advising some of the most important companies in the country in these areas, as well as several foreign companies.</p><p>Part of his professional practice is also directed to litigation in the areas indicated above. He has been a university professor of Intellectual Property.</p><p>In the corporate field, he collaborates with foreign and national companies, supporting them from their creation and in their development. His support to both national and foreign companies has helped them to develop their businesses in the country, safely and in compliance with the Law.</p><p>His practice has also extended to the branches of Insurance and Contractual Law.</p><p><strong>Education:</strong></p><ul><li>University of Cuenca, Doctor of Jurisprudence.</li><li>University of Azuay, specialist in University Education.</li><li>Private Technical University of Loja, specialist in Business Law.</li><li>Private Technical University of Loja, Master's Degree in Business Law.</li></ul><p><strong>Languages:</strong></p><ul><li>Spanish</li><li>English</li></ul>",
+      "bio_zh": "<p>安东尼奥·马丁内斯·蒙特西诺斯博士（Dr. Antonio Martínez Montesinos）的职业生涯主要集中在知识产权、竞争法和公司法领域，为国内一些重要的公司以及多家外国公司提供咨询服务。</p><p>他的职业生涯还涉及上述领域的诉讼。他曾担任知识产权领域的大学教授。</p><p>在公司法领域，他与国内外公司合作，为企业从创立到发展提供支持。他为国内外公司提供支持，帮助他们在该国安全合规地发展业务。</p><p>他的执业范围还延伸至保险法和合同法领域。</p><p><strong>教育背景：</strong></p><ul><li>昆卡大学，法学博士。</li><li>阿苏艾大学，大学教育专家。</li><li>洛哈私立技术大学，商法专家。</li><li>洛哈私立技术大学，商法硕士学位。</li></ul><p><strong>语言：</strong></p><ul><li>西班牙语</li><li>英语</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 17,
+      "image": "uploads/team/partners/antonio-martinez-montesinos.jpg"
+    },
+    {
+      "id": 910,
+      "slug": "andres-marquez-acosta",
+      "name": "Andrés Márquez Acosta",
+      "name_zh": "安德烈斯·马克斯·阿科斯塔",
+      "role": "IP Attorney",
+      "role_zh": "知识产权律师",
+      "region": "Colombia",
+      "region_zh": "哥伦比亚",
+      "mapLabel": "Colombia",
+      "mapLabel_zh": "哥伦比亚",
+      "coords": [
+        -74.07,
+        4.71
+      ],
+      "bio": "<p><strong>Experience:</strong></p><p>Attorney with extensive experience in managing corporate intellectual property portfolios; valuations and transactions of intellectual property assets; professional with extensive skills in negotiations, agreements and litigation in various areas of intellectual property and market law.</p><p>Andrés is an expert in valuations and transactions of intellectual property assets, providing the clients with a strategic and insightful approach in the management of their intangible assets. His vast knowledge and experience allow for the maximization of the value of intellectual assets in commercial agreements and corporate transactions.</p><p><strong>Education:</strong></p><ul><li>Specialization in Valuation of intellectual assets from the Universidad Externado de Colombia</li><li>Specialization in Industrial Property, Copyright and New Technologies from the Universidad Externado de Colombia</li><li>Lawyer from the Universidad Pontificia Bolivariana</li></ul><p><strong>Academic and Teaching Activities:</strong></p><p>University professor at EAFIT, Universidad de Medellín, Universidad Autónoma, Inst. Universitaria Salazar y Herrera in the areas of Intellectual Property and markets</p><p>Lecturer on Intellectual Property and market law</p><p>Member of ASIPI, ACPI</p>",
+      "bio_zh": "<p><strong>工作经历：</strong></p><p>安德烈斯（Andrés）是一名在管理企业知识产权组合方面具有丰富经验的律师，擅长知识产权资产的估值与交易。他在谈判、协议和各类知识产权及市场法领域的诉讼中具备广泛的专业技能。作为知识产权资产估值与交易方面的专家，他为客户在管理无形资产方面提供战略性和洞察力的建议。他的丰富知识和经验使他能够在商业协议和企业交易中最大化知识产权资产的价值。</p><p><strong>教育背景：</strong></p><ul><li>哥伦比亚外部大学知识资产评估专业</li><li>哥伦比亚外部大学工业产权、版权和新技术专业</li><li>玻利瓦尔教皇大学律师</li></ul><p><strong>学术及教学活动：</strong></p><ul><li>在EAFIT大学、麦德林大学、自治大学和萨拉查·耶雷拉大学学院教授知识产权和市场法课程</li><li>知识产权和市场法讲师</li><li>ASIPI（美洲知识产权协会）和ACPI（哥伦比亚知识产权协会）成员</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 18,
+      "image": "uploads/team/partners/andres-marquez-acosta.jpg"
+    },
+    {
+      "id": 911,
+      "slug": "carlos-corrales",
+      "name": "Carlos Corrales",
+      "name_zh": "卡洛斯·科拉莱斯",
+      "role": "IP Attorney",
+      "role_zh": "知识产权律师",
+      "region": "Costa Rica",
+      "region_zh": "哥斯达黎加",
+      "mapLabel": "Costa Rica",
+      "mapLabel_zh": "哥斯达黎加",
+      "coords": [
+        -84.09,
+        9.93
+      ],
+      "bio": "<p><strong>Expertise:</strong></p><p>Carlos Corrales began working in Intellectual Property in Corrales &amp; Associates since 1993 as a paralegal. In 1997 he obtained his law degree at the University of Costa Rica. In 1998 he earned his master’s degree, LL.M. Intellectual Property in the prestigious Franklin Pierce School of Law, University of New Hampshire, USA.</p><p>In 1999 he worked as advisor to the Ministry of Foreign Trade, working in the negotiations of the Free Trade Agreement with Chile, FTAA and bilateral investment treaties with Switzerland and South Korea. In 2000 he joined again Corrales &amp; Associates and since then has been in private practice with emphasis on Intellectual Property and Corporate Law. In 2013 founded Core IP, Ltda, as a boutique IP firm, advising not only clients but local firms in IP as well.</p><p>He has also worked as a professor in the master’s program in Intellectual Property from UNED and other universities. Carlos is co-founder of the Association of Intellectual Property Professionals in Costa Rica APPICR, been its President between 2010-2012. He is currently active in APPICR and other associations such as INTA, ASIPI and APRAM.</p><p><strong>Qualifications:</strong></p><ul><li>JD University of Costa Rica and Notary Public</li><li>LL.M. in Intellectual Property, Franklin Pierce School of Law, University of New Hampshire.</li></ul><p><strong>Languages:</strong></p><ul><li>Spanish, English, French and Italian</li></ul>",
+      "bio_zh": "<p><strong>专业背景：</strong></p><p>卡洛斯·科拉雷斯（Carlos Corrales）自1993年开始在Corrales &amp; Associates从事知识产权工作，担任法律助理。1997年，他在哥斯达黎加大学获得法学学位。1998年，他在美国新罕布什尔大学富兰克林·皮尔斯法学院获得知识产权法硕士学位（LL.M.）。</p><p>1999年，他担任哥斯达黎加外贸部顾问，参与智利自由贸易协定、FTAA以及与瑞士和韩国的双边投资条约谈判。2000年，他重返Corrales &amp; Associates，自此开始专注于知识产权和公司法的私人执业。2013年，他创立了Core IP, Ltda，一家专注于知识产权的精品律所，不仅为客户提供咨询，还为当地公司提供知识产权方面的建议。</p><p>他还曾在UNED等大学的知识产权硕士课程中担任教授。卡洛斯是哥斯达黎加知识产权专业人士协会（APPICR）的联合创始人，并于2010-2012年担任该协会的主席。他目前活跃于APPICR及其他组织，如INTA（国际商标协会）、ASIPI（美洲知识产权协会）和APRAM（知识产权律师协会）。</p><p><strong>资质：</strong></p><ul><li>哥斯达黎加大学法学博士及公证师</li><li>美国新罕布什尔大学富兰克林·皮尔斯法学院知识产权法硕士（LL.M.）</li></ul><p><strong>语言：</strong></p><ul><li>西班牙语、英语、法语和意大利语</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 19,
+      "image": "uploads/team/partners/carlos-corrales.jpg"
+    },
+    {
+      "id": 912,
+      "slug": "arturo-zacapa",
+      "name": "Arturo Zacapa",
+      "name_zh": "阿图罗·萨卡帕",
+      "role": "Managing Partner",
+      "role_zh": "管理合伙人",
+      "region": "Honduras",
+      "region_zh": "洪都拉斯",
+      "mapLabel": "Honduras",
+      "mapLabel_zh": "洪都拉斯",
+      "coords": [
+        -87.19,
+        14.07
+      ],
+      "bio": "<p>Arturo is the Managing Partner of Dentons in Honduras. With over 17 years of experience in the legal industry, he is a key figure in the region for intellectual property legal services, a recognized corporate attorney in cross-border M&amp;A transactions, and a strategist focused on advising multinationals in Honduras. Arturo has an outstanding network of contacts that extends both nationally and internationally.</p><p>Prior to the combination with Dentons, Arturo served as Co-Managing Partner and Head of the Intellectual Property practice at his family firm, Gustavo Zacapa y Asociados, where he and his team positioned the firm as a leader in the field.</p><p>Arturo is also an expert in foreign direct investment in Honduras. He currently represents more than 40 multinational companies from various industries and sectors as a Director in Honduras, providing comprehensive legal advice on all areas of their operations and on how to conduct their business in Honduras.</p><p>Dentons provides comprehensive assistance to its clients, going beyond legal matters to encompass a wide range of services such as public relations with the government and private companies, strategic consulting, employee relocation, payroll and tax management, financing, and practically everything they need to know about Honduras.</p><p><strong>Education:</strong></p><ul><li>Universidad Tecnológica Centroamericana, 2011, Law Degree</li></ul>",
+      "bio_zh": "<p>阿图罗（Arturo）是Dentons律所在洪都拉斯的管理合伙人，拥有超过17年的法律行业经验。他是该地区知识产权法律服务的关键人物，也是跨境并购交易中备受认可的公司律师，专注于为跨国公司在洪都拉斯提供战略咨询。阿图罗拥有出色的国内外广泛人脉网络。</p><p>在与Dentons合并之前，阿图罗曾担任家族律所Gustavo Zacapa y Asociados的联合管理合伙人兼知识产权部门主管，他和团队将该事务所打造成了该领域的领导者。</p><p>阿图罗还是洪都拉斯外商直接投资的专家，目前代表来自多个行业和领域的40多家跨国公司，担任其在洪都拉斯的董事，为其业务运营的各个方面提供全面法律建议，并指导它们如何在洪都拉斯开展业务。</p><p>Dentons为客户提供全面的协助，涵盖的不仅仅是法律事务，还包括公共关系、战略咨询、员工迁移、薪资和税务管理、融资等几乎所有与洪都拉斯相关的服务。</p><p><strong>教育背景：</strong></p><ul><li>2011年，中美洲理工大学法学学位</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 20,
+      "image": "uploads/team/partners/arturo-zacapa.jpg"
+    },
+    {
+      "id": 913,
+      "slug": "gabriela-bodden",
+      "name": "Gabriela Bodden",
+      "name_zh": "加布里埃拉·博登",
+      "role": "Joint Managing Partner",
+      "role_zh": "联合管理合伙人",
+      "region": "Nicaragua",
+      "region_zh": "尼加拉瓜",
+      "mapLabel": "Nicaragua",
+      "mapLabel_zh": "尼加拉瓜",
+      "coords": [
+        -86.25,
+        12.13
+      ],
+      "bio": "<p><strong>Expertise:</strong></p><p>Gabriela has 25 years of expertise in the intellectual property field. She is a recognized expert in international intellectual property law in the Caribbean and Latin America.</p><p>She is the Joint Managing Partner at Eproint.</p><p>Gabriela is consistently ranked as a top lawyer by Chambers and Partners, Legal 500, WTR 1000 and MIP Stars, amongst others: “Bodden has a particularly strong track record in clearance searches and trade mark prosecution, as well as advising on IP matters related to medical cannabis´´ (Legal500) ´´; “Department co-head Gabriela Bodden is highly experienced assisting local and international clients with a range of IP matters. Clients enthuse: “She is incredibly hard-working and really understands and adapts to the needs of the client. She also has in-depth knowledge of other jurisdictions.” Another source observes that “she is clear in her evaluations and very effective.” (Chambers and Partners); “Bodden brings incredible international expertise to the practice and is brilliant at getting things done in the Caribbean and other locales. ´´ (WTR 1000).</p><p>Gabriela’s expertise focuses exclusively on the highly specialized area of intellectual property law, cannabis law, trademark law, patent matters amongst other areas. She counsels clients in the selection and registration process of IP rights and their enforcement (on piracy and anti-counterfeiting strategies, handling complex opposition actions, lawsuits in various countries), securing their success by providing easy to understand legal guidance so that they can focus their full potential, adding a significant competitive advantage to clients’ portfolios.</p><p>Her passion for research has motivated her to have authored numerous articles on intellectual property law that have been published in the international guild.</p><p>She is currently the appointed President of the AIPPI CA-Caribbean Regional Group.</p><p><strong>Qualifications:</strong></p><ul><li>LLM in Intellectual Property Law</li><li>Candidate for a Master’s Degree in Intellectual Property and Tech Law by the International University of Valencia, Spain.</li><li>Candidate to a Diploma in Medical Legal Cannabis, Phytosanitary and Business Aspects of Cannabis by the University of El Rosario, Colombia.</li><li>Course on Patents and Utility Models of the Patent and Trademark Office and the Patents Center of the University of Barcelona, Barcelona, Spain.</li><li>Bachelors of Law with an emphasis in Business Management (ULACIT)</li><li>Licentiate degree in Law (ULACIT)</li><li>Attorney at Law / Notary Public</li></ul><p><strong>Languages:</strong></p><ul><li>English / Spanish (full proficiency)</li></ul>",
+      "bio_zh": "<p><strong>专业背景：</strong></p><p>加布里埃拉（Gabriela）在知识产权领域拥有25年的经验，是加勒比地区和拉丁美洲国际知识产权法的公认专家。她是Eproint的联合管理合伙人。</p><p>加布里埃拉在多个知名法律排名中常年位列顶尖律师，如Chambers and Partners、Legal 500、WTR 1000和MIP Stars等。Legal500称她“在清算检索和商标诉讼方面有着特别强的业绩，并在与医用大麻相关的知识产权事务上提供咨询”；Chambers and Partners表示：“部门联合主管加布里埃拉·博登（Gabriela Bodden）在协助本地和国际客户处理各种知识产权事务方面经验丰富。客户称赞道：‘她非常勤奋，真正了解并适应客户的需求，同时对其他司法管辖区也有深入了解。’还有客户指出，‘她在评估中非常清晰且能给出非常有效的解决途径。’”；WTR 1000则称赞她“为该业务带来了令人难以置信的国际专业知识，并且在加勒比地区及其他地区出色地完成任务”。</p><p>加布里埃拉的专长集中在高度专业化的知识产权法领域，包括大麻法、商标法、专利事务等。她为客户提供有关知识产权权利选择和注册过程的咨询，并在执行这些权利时（如打击盗版和反假冒策略、处理复杂的异议案件、跨国诉讼）为客户提供简单易懂的法律指导，帮助客户全力发挥潜力，为客户的知识产权组合增添显著的竞争优势。</p><p>她对研究的热情促使她撰写了许多关于知识产权法的文章，并在国际协会中发表。她目前是国际知识产权保护协会（AIPPI）中美洲-加勒比地区小组的现任主席。</p><p><strong>资质：</strong></p><ul><li>知识产权法法学硕士</li><li>西班牙瓦伦西亚国际大学知识产权与科技法硕士学位候选人。</li><li>哥伦比亚埃尔罗萨里奥大学医用大麻、大麻植物检疫和商业方面文凭候选人。</li><li>西班牙巴塞罗那专利商标局和巴塞罗那大学专利中心的专利和实用新型课程。</li><li>法学学士（主修商业管理） (ULACIT)</li><li>法学学士学位（ULACIT）</li><li>律师 / 公证员</li></ul><p><strong>语言：</strong></p><ul><li>英语 / 西班牙语 (熟练掌握)</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 21,
+      "image": "uploads/team/partners/gabriela-bodden.jpg"
+    },
+    {
+      "id": 914,
+      "slug": "edy-portal",
+      "name": "Edy Portal",
+      "name_zh": "艾迪 波多",
+      "role": "Partner",
+      "role_zh": "合伙人",
+      "region": "El Salvador",
+      "region_zh": "萨尔瓦多",
+      "mapLabel": "El Salvador",
+      "mapLabel_zh": "萨尔瓦多",
+      "coords": [
+        -89.19,
+        13.69
+      ],
+      "bio": "<p><strong>Expertise:</strong></p><p>Practice Head Edy Guadalupe Portal is a partner at Eproint and has more than 25 years of experience in Intellectual Property. Since 1995, she has been recognized as the Salvadoran voice of Intellectual Property protection for always informing the IP community about changes to IP law and international treaties.</p><p>During her career, Mrs. Portal has helped numerous international law firms and in-house counsel with all facets of their IP matters in El Salvador and Central America. Her extensive practice includes work in trademarks, patents, industrial designs, utility models, copyrights, unfair competition, foreign investment, regulatory law/health registrations, licensing, franchising, appellations of origin, geographical indications, IP litigation, fashion law, new technologies, data privacy, cybersecurity, domain names, entertainment law, advertisement law, trade secrets, valuation of intangibles, and IP due diligence. She is also recognized for the great anti-piracy and anti-counterfeiting results she has delivered for her clients. She also helps coordinate Latin America Intellectual Property Protection for the firm.</p><p>Edy is a member of the most important worldwide intellectual property associations and organizations. She collaborates as a faculty member of INTA´s course on International Trademark Law and Practice during that group’s annual meeting. She additionally is a Founding Board Member and past President of the Salvadoran Association of Intellectual Property (ASPI), serves on the Technical Committee of Trademark Attorneys at the Salvadoran Trademark and Patent Office, and represents Eproint on the IP Committee of the American Chamber of Commerce (AMCHAM). She has been the Salvadoran National Delegate for the Inter-American Association of Intellectual Property (ASIPI) for several terms and was elected the first President of the AIPPI regional group for Central America and the Caribbean.</p><p>Edy is consistently recognized in prestigious legal directories and publications such as Chambers and Partners Global and Latin America, which has ranked her in its Band 1 since 2011. She also appears in Legal 500, IP Stars, Who´s Who Legal, and WTR 1000.</p><p>According to Chambers, Edy is considered “a renowned lawyer in the IP field” by market sources, who describe her as “highly responsive and reliable with very clear expertise in IP cases.” They add: She does whatever is necessary for her clients.</p><p><strong>Qualifications:</strong></p><ul><li>University of California, Berkeley- School of Law, Master of Laws (LL.M), with a specialization in Intellectual Property and Technology plus Business Law.</li><li>Franklin Pierce Center for Intellectual Property, University of New Hampshire, Intellectual Property Summer Institute (IPSI).</li><li>Yale University, Managing Program for Lawyers (MPL), New Haven, Connecticut.</li><li>International Arbitration Course organized by ASIPI, WIPO, and Bogotá Chamber of Commerce. Cartagena, Colombia.</li><li>Florida International University, X Course in International Commerce Negotiation. IP Rights: From Negotiation to Implementation. Miami, Florida.</li><li>Universidad Dr. José Matías Delgado, J.D. Law, El Salvador.</li></ul><p><strong>Languages:</strong></p><ul><li>Spanish, English, and knowledge of French</li></ul>",
+      "bio_zh": "<p><strong>专业知识：</strong></p><p>Eproint的合伙人Edy Portal是知识产权领域的负责人，拥有超过25年的知识产权经验。自1995年以来，她因不断向知识产权社区传达关于知识产权法和国际条约变化的信息而被公认为萨尔瓦多知识产权保护的代言人。</p><p>在其职业生涯中，Portal女士曾帮助众多国际律师事务所和内部法律顾问处理萨尔瓦多和中美洲知识产权事务的各个方面。她的广泛的工作经历包括商标、专利、工业设计、实用新型、版权、不正当竞争、外国投资、监管法/健康登记、许可、特许经营、原产地名称、地理标志、知识产权诉讼、时尚法、新技术、数据隐私、网络安全、域名、娱乐法、广告法、商业秘密、无形资产估值和知识产权尽职调查。她还因其为客户提供的出色反盗版和反假冒成果而受到认可。她还帮助公司协调拉丁美洲知识产权保护。</p><p>Edy是全球最重要的知识产权协会和组织的成员。她在该组织的年度会议上担任INTA国际商标法和实践课程的教员。她还是萨尔瓦多知识产权协会(ASPI)的创始董事会成员和前任主席，在萨尔瓦多商标和专利局的商标律师技术委员会任职，并代表Eproint参加美国商会(AMCHAM)的知识产权委员会。她曾多次担任美洲知识产权协会(ASIPI)的萨尔瓦多国家代表，并当选为AIPPI中美洲和加勒比地区区域小组的首任主席。</p><p>Edy在多个知名法律目录和出版物中获得持续认可，如《钱伯斯全球》和《钱伯斯拉丁美洲》，自2011年以来她一直位列其Band 1。此外，她还出现在《Legal 500》、《IP Stars》、《Who's Who Legal》和《WTR 1000》名单中。根据《钱伯斯》的报道，市场消息来源认为Edy是“知识产权领域的知名律师”，并形容她“反应迅速且可靠，对知识产权案件有非常明确的专长”。他们补充道：“她会为客户尽一切努力。”</p><p><strong>资质：</strong></p><ul><li>加州大学伯克利分校法学院，法学硕士(LL.M)，主修知识产权和技术以及商法。</li><li>新罕布什尔大学富兰克林皮尔斯知识产权中心、知识产权暑期学院（IPSI）。</li><li>耶鲁大学，律师管理课程(MPL)，康涅狄格州纽黑文。</li><li>由ASIPI、WIPO和波哥大商会组织的国际仲裁课程，哥伦比亚卡塔赫纳。</li><li>佛罗里达国际大学，国际商务谈判第十课程。知识产权：从谈判到实施。佛罗里达州迈阿密。</li><li>萨尔瓦多José Matías Delgado大学，法学博士（J.D.）。</li></ul><p><strong>语言：</strong></p><ul><li>西班牙语、英语和法语</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 22,
+      "image": "uploads/team/partners/edy-portal.jpg"
+    },
+    {
+      "id": 915,
+      "slug": "juan-sebastian-soto",
+      "name": "Juan Sebastián Soto L.",
+      "name_zh": "胡安·塞巴斯蒂安·索托 L.",
+      "role": "Founding Partner",
+      "role_zh": "创始合伙人",
+      "region": "Guatemala",
+      "region_zh": "危地马拉",
+      "mapLabel": "Guatemala",
+      "mapLabel_zh": "危地马拉",
+      "coords": [
+        -90.51,
+        14.63
+      ],
+      "bio": "<p>Juan Sebastián Soto is a founding partner of A.D. Sosa &amp; Soto.  Since the Firm’s inception, Mr. Soto has been responsible for building and strengthening its international strategic alliances.</p><p>Mr. Soto heads the Intellectual Property department and has vast experience in international business transactions, particularly international joint ventures, distributions, purchases, and franchise agreements.   Mr. Soto’s shrewd competence in the international field has placed him in the best position to render expert counsel for negotiating complex transnational contracts.  He has also been responsible for setting-up international teams to provide one-stop solutions for clients needing regional advice. As an experienced trained mediator, Mr. Soto has participated in significant mediation and negotiation proceedings, achieving successful outcomes for clients, thereby avoiding litigation.</p><p>Mr. Soto’s Intellectual Property team has created legal structures for local and foreign companies to protect trade secrets, trademarks, patents, industrial designs, copyrights, and other intangible assets. Mr. Soto’s accumulated experience and depth of substantive knowledge is paired with his procedural expertise.  Mr. Soto works closely with the firm’s litigation team to enforce intellectual property rights, obtain judicial actions to seize illegal products, and raid illegal sites.  He has also structured legal teams with attorneys in other practice areas, like taxation; where legal teams have been essential to validate the value of intangible assets for the proper calculation of royalties and the execution of use license agreements.</p><p>After years of attending international conventions and fostering international relationships, Mr. Soto has cultivated a powerful network of intellectual property experts to manage and protect intangible asset portfolios throughout the Central and South American region, Mexico, the Caribbean, and the United States.  Mr. Soto is also well-versed in the field of technology, which further bolsters his expertise in intellectual property.</p><p>Mr. Soto is acting President of the Guatemalan Chapter of the ICC’s Commission on Intellectual Property and IP Ambassador for Guatemala.  He has participated in worldwide discussions on overall strategies and methods to procure the most effective protection of intangible assets for companies doing business all over the world.</p><p>For the past eight years, Mr. Soto has served as President of the Risks Committee of Grupo Educativo del Valle, an educational institution that oversees the general strategy of two of the country’s most important educational institutions.  His experience as President has augmented Mr. Soto’s ability to provide compliance solutions for his clients and protect them from financial, legal, and taxation risks, in collaboration with other team members.</p><p><strong>Expertise:</strong></p><ul><li>Intellectual Property law</li><li>International business and corporate transactions</li><li>Negotiation and Mediation Proceedings</li><li>Franchise and distribution agreements</li><li>Technology and e-commerce</li></ul><p><strong>Education:</strong></p><ul><li>Attorney and Notary Public, magna cum laude, Universidad Francisco Marroquin, Guatemala (2000)</li><li>LL.M., International Law, Georgetown University Law Center, Washington DC (2002)</li></ul>",
+      "bio_zh": "<p>Juan Sebastián Soto是 AD Sosa &amp; Soto的创始合伙人。自公司成立以来，索托先生一直负责建立和加强其国际战略联盟。</p><p>索托先生是知识产权部门的负责人，在国际商业交易方面拥有丰富的经验，尤其是国际合资、分销、采购和特许经营协议。索托先生在国际领域的精明能力使他能够为复杂的跨国合同谈判提供专业建议。他还负责组建国际团队，为需要区域建议的客户提供一站式解决方案。作为一名经验丰富的训练有素的调解员，索托先生参与了重要的调解和谈判程序，为客户取得了成功的结果，从而避免了诉讼。</p><p>索托先生的知识产权团队为本地和外国公司创建了法律结构，以保护商业机密、商标、专利、工业设计、版权和其他无形资产。索托先生积累的经验和深厚的实质性知识与其程序专业知识相得益彰。索托先生与公司的诉讼团队密切合作，以执行知识产权、采取司法行动没收非法产品并突击搜查非法场所。他还与其他执业领域（如税务）的律师组建了法律团队；在这些领域，法律团队对于验证无形资产的价值、正确计算版税和执行使用许可协议至关重要。</p><p>多年来，索托先生参加国际会议并建立国际关系，建立了强大的知识产权专家网络，管理和保护中美洲和南美洲地区、墨西哥、加勒比地区和美国的无形资产组合。索托先生还精通技术领域，这进一步增强了他在知识产权方面的专业知识。</p><p>索托先生是国际商会知识产权委员会危地马拉分会代理主席兼危地马拉知识产权大使。他曾参与全球讨论，探讨如何为在世界各地开展业务的公司提供最有效的无形资产保护的总体战略和方法。</p><p>过去八年来，索托先生一直担任Grupo Educativo del Valle风险委员会主席，该机构负责监督该国两所最重要教育机构的总体战略。担任主席的经验增强了索托先生与其他团队成员合作为客户提供合规解决方案并保护他们免受财务、法律和税收风险的能力。</p><p><strong>专业知识：</strong></p><ul><li>知识产权法</li><li>国际商业和公司交易</li><li>谈判和调解程序</li><li>特许经营和分销协议</li><li>科技与电子商务</li></ul><p><strong>教育背景：</strong></p><ul><li>危地马拉弗朗西斯科·马罗昆大学，律师和公证人（2000年）</li><li>法学硕士，国际法，乔治城大学法学院，华盛顿特区 (2002)</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 23,
+      "image": "uploads/team/partners/juan-sebastian-soto.jpg"
+    },
+    {
+      "id": 916,
+      "slug": "enrique-cheang",
+      "name": "Enrique Cheang",
+      "name_zh": "张恩里克",
+      "role": "Lawyer & Industrial Property Agent",
+      "role_zh": "律师、工业产权代理人",
+      "region": "Venezuela",
+      "region_zh": "委内瑞拉",
+      "mapLabel": "Venezuela",
+      "mapLabel_zh": "委内瑞拉",
+      "coords": [
+        -66.9,
+        10.48
+      ],
+      "bio": "<p><strong>Education:</strong></p><ul><li>Lawyer. Universidad Santa María, Caracas, Venezuela (1992)</li><li>Postgraduate in Management and Organizational Development – Universidad Central de Venezuela (1993)</li><li>Industrial Property Agent (1993)</li><li>Arbitrator for Conflict Resolution, by the Supreme Court of Justice of the State of Florida, United States of America (2001)</li><li>Specialist in Intellectual Property. Universidad Metropolitana, Caracas, Venezuela (2003)</li><li>Specialist in Criminal Law. Universidad Santa María, Caracas, Venezuela (2007)</li></ul><p><strong>Practice Areas:</strong></p><ul><li>Trademarks, Patents, Litigation, Arbitration, Anti-Piracy, Domain Names, Regulatory Law.</li></ul><p><strong>Teaching Work:</strong></p><ul><li>Guest Ad-honorem Professor of the Intellectual Property Postgraduate Program, Universidad de Los Andes, Venezuela.</li></ul><p><strong>Languages:</strong></p><ul><li>Spanish/English</li></ul><p><strong>Memberships:</strong></p><ul><li>Ilustre Colegio de Abogados de Caracas</li><li>Venezuelan College of Industrial Property Agents</li><li>Arbitrator for Conflict Resolution designated by the Inter-American Association of Intellectual Property (ASIPI).</li><li>International Trademark Association (INTA)</li><li>Inter-American Association of Intellectual Property (ASIPI)</li><li>Licensing Executives Society (LES)</li><li>Colombian Association of Intellectual Property (ACPI).</li></ul>",
+      "bio_zh": "<p><strong>教育背景：</strong></p><ul><li>律师。委内瑞拉加拉加斯圣玛丽亚大学（1992年）</li><li>委内瑞拉中央大学管理与组织发展研究生（1993年）</li><li>工业产权代理人（1993）</li><li>美利坚合众国佛罗里达州最高法院冲突解决仲裁员（2001年）</li><li>知识产权专家。委内瑞拉加拉加斯大都会大学（2003年）</li><li>刑法专家。委内瑞拉加拉加斯圣玛丽亚大学（2007年）</li></ul><p><strong>执业领域：</strong></p><ul><li>商标、专利、诉讼、仲裁、反盗版、域名、监管法律。</li></ul><p><strong>教学工作：</strong></p><ul><li>委内瑞拉安第斯大学知识产权研究生项目客座荣誉教授。</li></ul><p><strong>语言：</strong></p><ul><li>西班牙语/英语</li></ul><p><strong>会员资格：</strong></p><ul><li>加拉加斯律师协会</li><li>委内瑞拉工业产权经纪人学院</li><li>美洲知识产权协会（ASIPI）指定的冲突解决仲裁员。</li><li>国际商标协会（INTA）</li><li>美洲知识产权协会（ASIPI）</li><li>许可贸易工作者协会 (LES)</li><li>哥伦比亚知识产权协会（ACPI）。</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 24,
+      "image": "uploads/team/partners/enrique-cheang.jpg"
+    },
+    {
+      "id": 917,
+      "slug": "gonzalo-fernandez-secco",
+      "name": "Gonzalo Fernández Secco",
+      "name_zh": "贡萨洛·费尔南德斯·赛科",
+      "role": "Founding Partner",
+      "role_zh": "创始合伙人",
+      "region": "Uruguay",
+      "region_zh": "乌拉圭",
+      "mapLabel": "Uruguay",
+      "mapLabel_zh": "乌拉圭",
+      "coords": [
+        -56.16,
+        -34.9
+      ],
+      "bio": "<p>Gonzalo Fernández Secco is the founding partner of Fernández Secco &amp; Asociados and currently works in the Intellectual Property Department.</p><p>He is an Industrial Property Agent, Public Accountant and Bachelor in Administration from the School of Economics and Administration of the University of the Oriental Republic of Uruguay (Retired 07/06/2017).</p><p>In his teaching career he was assistant professor of Accounting II and Technical and Tax Legislation at the School of Economics and Administration of the Universidad de la República Oriental del Uruguay.</p><p>He is a member of the American Intellectual Property Law Association (AIPLA), the European Communities Trade Mark Association (ECTA), the International Trademark Association (INTA), the Interamerican Association of Industrial Property (ASIPI), the Brazilian Association of Intellectual Property (ABPI), the Association Internationale pour la Protection de la Propriéte Intellectuelle (AIPPI), MARQUES and the Fédération Internationale Des Conseils en Propriété Intellectuelle (FICPI). He is also a member of the Uruguayan Association of Industrial Property Agents (AUDAPI), China Trademark Association (CTA) and observer at the Asian Patent Attorneys Association (APAA) (The American Intellectual Property Law Association).</p><p><strong>Languages:</strong></p><ul><li>Spanish, English, Portuguese.</li></ul>",
+      "bio_zh": "<p>贡萨洛·费尔南德斯·赛科（Gonzalo Fernández Secco）是Fernández Secco &amp; Asociados的创始合伙人，目前在知识产权部门工作。</p><p>他是一名工业产权代理人、公共会计师，拥有乌拉圭东岸共和国大学经济与管理学院的管理学学士学位（2017年7月6日退休）。</p><p>在他的教学生涯中，他曾担任乌拉圭东方共和国大学经济与管理学院会计II和技术与税收立法的助理教授。</p><p>他是美国知识产权法协会(AIPLA)、欧洲共同体商标协会(ECTA)、国际商标协会(INTA)、美洲工业产权协会(ASIPI)、巴西知识产权协会(ABPI)、国际保护知识产权协会Intellectuelle (AIPPI)、MARQUES和Fédération Internationale Des Conseils en所有权Intellectuelle （FICPI）会员。他还是乌拉圭工业产权代理人协会（AUDAPI）、中华商标协会（CTA）会员以及亚洲专利代理人协会（APAA）（美国知识产权法协会）观察员。</p><p><strong>语言：</strong></p><ul><li>西班牙语、英语、葡萄牙语。</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 25,
+      "image": "uploads/team/partners/gonzalo-fernandez-secco.jpg"
+    },
+    {
+      "id": 918,
+      "slug": "rodrigo-sammut",
+      "name": "Rodrigo Sammut",
+      "name_zh": "罗德里格·萨穆特",
+      "role": "Patent & Trademark Attorney",
+      "role_zh": "专利商标律师",
+      "region": "Chile",
+      "region_zh": "智利",
+      "mapLabel": "Chile",
+      "mapLabel_zh": "智利",
+      "coords": [
+        -70.67,
+        -33.45
+      ],
+      "bio": "<p><strong>Professional Experience:</strong></p><p>Experience in international markets</p><p>Experience in domain names procedures (UDRP) both in terms of drafting and monitoring complaints and responses to complaints, as in the analysis and resolution of such proceedings.</p><p>Attend International conferences on a regular basis.</p><p>Lecturer at UNIACC (Art and Communication University in Santiago, Chile)</p><p><strong>Education:</strong></p><ul><li>Registered Patent and Trademark Attorney, Spain (2011)</li><li>International MBA, IEDE Business School, Madrid and Santiago de Chile (2008)</li><li>Recognition Bachelor of Laws in Spain , Universidad de Sevilla (2010)</li><li>Master in Laws, Industrial Property, Université Paris Panthéon-Assas (2005)</li><li>Law and Political Science Degree in France, Université de Nantes (2004)</li><li>Student Exchange for 1 year, University of Montréal, Canada (2003)</li></ul><p><strong>Practice Areas:</strong></p><ul><li>Domain name</li><li>Trademark</li><li>Patent</li><li>International department</li></ul><p><strong>Languages:</strong></p><ul><li>Spanish, French, English, German and Chinese (beginner level)</li></ul>",
+      "bio_zh": "<p><strong>专业经验：</strong></p><ul><li>国际市场经验</li><li>拥有域名程序（UDRP）方面的经验，包括起草和监控投诉及对投诉的回应，以及对此类程序的分析和解决。</li><li>定期参加国际会议。</li><li>UNIACC（智利圣地亚哥艺术与传播大学）讲师</li></ul><p><strong>教育背景：</strong></p><ul><li>西班牙注册专利商标律师（2011年）</li><li>马德里和智利圣地亚哥IEDE商学院国际MBA（2008年）</li><li>西班牙塞维利亚大学法学学士学位(2010)</li><li>巴黎先贤祠-阿萨斯大学工业产权法学硕士（2005年）</li><li>法国南特大学法学与政治学学位（2004年）</li><li>加拿大蒙特利尔大学学生交流1年（2003年）</li></ul><p><strong>执业领域：</strong></p><ul><li>域名</li><li>商标</li><li>专利</li><li>国际部</li></ul><p><strong>语言：</strong></p><ul><li>西班牙语、法语、英语、德语和中文（初级）</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 26,
+      "image": "uploads/team/partners/rodrigo-sammut.jpg"
+    },
+    {
+      "id": 919,
+      "slug": "joaquin-fernando-escobar-cabezas",
+      "name": "Joaquín Fernando Escobar Cabezas",
+      "name_zh": "华金·费尔南多·埃斯科瓦尔·卡贝萨斯",
+      "role": "Founding Partner",
+      "role_zh": "创始合伙人",
+      "region": "Bolivia",
+      "region_zh": "玻利维亚",
+      "mapLabel": "Bolivia",
+      "mapLabel_zh": "玻利维亚",
+      "coords": [
+        -68.15,
+        -16.5
+      ],
+      "bio": "<p>Born in La Paz, Bolivia, on June 9, 1989.</p><p><strong>Education:</strong></p><ul><li>Degree in legal sciences of the University of Bolivia Aquino, with a major in Corporate Law and Intellectual Property.</li></ul><p><strong>Practice Areas:</strong></p><p>Business Law, Corporate Law, Civil Law, Customs Law, Commercial Law and Banking.</p><p>Joaquin Fernando Escobar Cabezas is partner founder of Escobar &amp; Escobar. He is a lawyer specialized in corporate law and intellectual property more specifically in the Area of litigation.</p><p><strong>Memberships:</strong></p><p>Is currently a member of the International Trademark Association – INTA, Asociación Interamericana de la Propiedad Intelectual – ASIPI, American Intellectual Property Law Association, The German Association for the Protection of Intellectual Property, Business Development Academy, World Law Alliance, Global IP Attorneys, Martindale-Hubbell, China Intellectual Property – China IP and REGULAFFAIRS.</p><p><strong>Languages:</strong></p><ul><li>Spanish, English, Italian.</li></ul>",
+      "bio_zh": "<p>1989年6月9日出生于玻利维亚拉巴斯。</p><p><strong>教育背景：</strong></p><ul><li>玻利维亚阿基诺大学法学学位，主修公司法和知识产权。</li></ul><p><strong>执业领域：</strong></p><ul><li>商业法、公司法、民法、海关法、商法和银行法。</li><li>Joaquin Fernando Escobar Cabezas是 Escobar &amp; Escobar的合伙人创始人。作为一名律师，他专攻公司法和知识产权，尤其擅长诉讼领域。</li></ul><p><strong>会员资格：</strong></p><ul><li>Joaquin目前是以下组织的成员：国际商标协会（INTA）、美洲知识产权协会（ASIPI）、美国知识产权法律协会、德国知识产权保护协会、商业发展学院、世界法律联盟、全球知识产权律师协会、Martindale-Hubbell、中国知识产权协会（China IP）和REGULAFFAIRS。</li></ul><p><strong>语言：</strong></p><ul><li>西班牙语、英语、意大利语。</li></ul>",
+      "group": "partner",
+      "featured": false,
+      "draft": false,
+      "sort": 27,
+      "image": "uploads/team/partners/joaquin-fernando-escobar-cabezas.jpg"
+    }
+  ]
+}

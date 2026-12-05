@@ -1,0 +1,11 @@
+# Uploaded files are images only — never execute scripts here
+Options -Indexes -ExecCGI
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .phps
+RemoveType .php .phtml .php3 .php4 .php5 .php7 .phps
+<FilesMatch "\.(php|phtml|phar|php\d|phps|cgi|pl|py|sh)$">
+  Require all denied
+</FilesMatch>
+# Photos of profiles removed by management (2 Dec 2026): never serve them, even if an old copy remains
+<Files "20201106112256.jpg">
+  Require all denied
+</Files>
