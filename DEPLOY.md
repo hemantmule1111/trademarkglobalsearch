@@ -26,6 +26,19 @@ The same build runs at a domain root (`https://example.com/`) or in a subfolder
 (`https://wpart.co.in/trademarkglobalsearch/`). `index.php` detects its folder and sets a `<base>` tag.
 Nothing needs rebuilding or editing when you move it.
 
+## Linux hosting with Node.js (recommended for www.trademarkglobalsearch.com)
+
+`npm run build` also creates **`deploy-node/`**. It is the complete site served by one Node.js program (`backend-node/app.js`), with no PHP and no database.
+It does everything the PHP backend does except the admin panel, which is switched off:
+- SEO tags and readable page text
+- old-URL 301 redirects
+- the contact form, with SMTP or sendmail
+- sitemap.xml and robots.txt
+
+Installation (control-panel "Node.js App" or a VPS), settings and post-launch checks are in **`backend-node/README-LINUX.md`**, which is also included in the package.
+
+Every package also contains `content.json`, a public snapshot of the content. If no backend answers `api/content.php` (plain static hosting), the app loads that file instead, so pages still render.
+
 ## Windows / IIS hosting (ASP.NET, no PHP)
 
 `npm run build` creates two packages from the same React frontend:

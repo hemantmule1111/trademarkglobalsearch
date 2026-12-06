@@ -40,7 +40,11 @@ export default function Home() {
   const [cat, setCat] = useState('all');
 
   const network = useMemo(
-    () => team.filter((p) => isVisible(p) && p.coords && p.slug !== 'tao-wang').map((p) => ({ key: p.slug, label: p.mapLabel || p.region, coords: p.coords, name: p.name })),
+    () => [
+      // United States: the TMSG team itself (HQ pin stays at Greenwich); the marker sits mid-country so it can be tapped separately.
+      { key: 'united-states', label: t('United States', '美国'), coords: [-98.58, 39.83], name: t('TMSG U.S. team', 'TMSG 美国团队'), href: '/team' },
+      ...team.filter((p) => isVisible(p) && p.coords && p.slug !== 'tao-wang').map((p) => ({ key: p.slug, label: p.mapLabel || p.region, coords: p.coords, name: p.name })),
+    ],
     [team]
   );
   const pillars = useMemo(() => parsePillars(pages.why.body), [pages.why.body]);
@@ -85,7 +89,7 @@ export default function Home() {
               </div>
               <p className="hero__network-who" aria-live="polite">
                 {focused ? (
-                  <>{t('Local expertise:', '当地专家：')} <Link to={`/team/${focused.key}`}>{focused.name} <Arrow /></Link></>
+                  <>{t('Local expertise:', '当地专家：')} <Link to={focused.href || `/team/${focused.key}`}>{focused.name} <Arrow /></Link></>
                 ) : (
                   <>{t('Coordinated from Greenwich, Connecticut.', '由康涅狄格州格林威治总部统一协调。')}</>
                 )}

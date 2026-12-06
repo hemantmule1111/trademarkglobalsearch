@@ -2,10 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Safety net: send http:// and non-www visitors to https://www. at once (the real 301 belongs in the server config). Only acts on the production domain. -->
+    <script>(function(l){var h=l.hostname;if((h==='trademarkglobalsearch.com'||h==='www.trademarkglobalsearch.com')&&(l.protocol!=='https:'||h!=='www.trademarkglobalsearch.com'))l.replace('https://www.trademarkglobalsearch.com'+l.pathname+l.search+l.hash)})(location);</script>
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0b1b33" />
-    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" href="favicon.png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet" />

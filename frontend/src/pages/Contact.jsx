@@ -85,16 +85,47 @@ export function InquiryForm() {
     }));
   }, [params]); // eslint-disable-line
 
-  const on = (k) => (e) => setF((x) => ({ ...x, [k]: e.target.value }));
+  const on = (k) => (e) => {
+    setF((x) => ({ ...x, [k]: e.target.value }));
+    // The red marking goes away as soon as the visitor fixes that field.
+    setState((s) => (s.fields[k] ? { ...s, fields: Object.fromEntries(Object.entries(s.fields).filter(([key]) => key !== k)) } : s));
+  };
   const isSearch = /search/.test(f.service) || f.mark;
 
   const submit = async (e) => {
     e.preventDefault();
+    // Checked here as well as on the server, because the e-mail relay used on static hosting does not validate.
+    const fields = {};
+    if (f.name.trim().length < 2) fields.name = t('Please enter your name.', '请输入您的姓名。');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) fields.email = t('Please enter a valid email address.', '请输入有效的电子邮箱地址。');
+    if (f.message.trim().length < 2 && !f.mark.trim()) fields.message = t('Tell us a little about what you need.', '请简要说明您的需求。');
+    if (Object.keys(fields).length) {
+      // Name the fields in the message and jump to the first one, so the problem is never out of sight.
+      const names = { name: t('Full name', '姓名'), email: t('Email', '电子邮箱'), message: t('How can we help?', '需要我们提供哪些帮助？') };
+      const list = Object.keys(fields).map((k) => t(`“${names[k]}”`, `“${names[k]}”`)).join(t(', ', '、'));
+      setState({ status: 'error', error: t(`Please check the highlighted fields: ${list}`, `请检查标红的字段：${list}`), fields });
+      const form = e.currentTarget;
+      setTimeout(() => {
+        const el = form.querySelector('.has-err input, .has-err textarea');
+        if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.focus({ preventScroll: true }); }
+      }, 30);
+      return;
+    }
+
     setState({ status: 'sending', error: '', fields: {} });
-    // The admin always sees the English service name; `lang` tells them which language to reply in.
+    // The team always sees the English service name; `lang` tells them which language to reply in.
     const rawService = raw.services.find((s) => s.slug === f.service);
+    const relay = {
+      to: settings.email || 'support@trademarkglobalsearch.com',
+      page: window.location.href,
+      web3formsKey: settings.web3formsKey || '', // set in content settings (see tools/i18n/apply-static-2026-12-06.mjs)
+      failMsg: t(
+        `Sorry, your message could not be sent. Please e-mail us at ${settings.email} or call ${settings.phone}.`,
+        `抱歉，留言未能发送。请发送电子邮件至 ${settings.email} 或致电 ${settings.phone}。`
+      ),
+    };
     try {
-      await api.contact({ ...f, service: rawService ? rawService.title : 'General inquiry', lang: LANG });
+      await api.contact({ ...f, service: rawService ? rawService.title : 'General inquiry', lang: LANG }, relay);
       setState({ status: 'sent', error: '', fields: {} });
     } catch (err) {
       setState({ status: 'error', error: err.message, fields: err.fields || {} });

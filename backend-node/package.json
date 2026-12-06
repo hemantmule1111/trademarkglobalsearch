@@ -1,0 +1,16 @@
+{
+  "name": "tmsg-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trademark Global Search website server (Linux, Node.js)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

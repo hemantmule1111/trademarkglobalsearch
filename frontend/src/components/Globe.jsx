@@ -137,7 +137,9 @@ export default function Globe({ points, hq, focus, onSelect, className = '' }) {
       }
 
       // arcs from HQ
-      const t = (now - s.t0) / 1000;
+      // requestAnimationFrame's timestamp can be slightly earlier than t0 on the first frame; never let t go negative
+      // (a negative t gave line[-1] below, which threw and froze the globe).
+      const t = Math.max(0, (now - s.t0) / 1000);
       points.forEach((pt, idx) => {
         if (!hq) return;
         const line = arc(hq.coords, pt.coords);
@@ -162,7 +164,7 @@ export default function Globe({ points, hq, focus, onSelect, className = '' }) {
           const f = ((t * 0.35 + idx * 0.13) % 1);
           const i = Math.floor(f * (line.length - 1));
           const c = line[i];
-          if (vis(c)) {
+          if (c && vis(c)) {
             const p = proj(c);
             const lift = 1 + 0.08 * Math.sin(f * Math.PI);
             ctx.fillStyle = '#fff3d1';

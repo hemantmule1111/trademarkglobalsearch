@@ -1,0 +1,19 @@
+{
+  "site_url": "https://www.trademarkglobalsearch.com",
+  "search_indexing": true,
+  "canonical_host": "www.trademarkglobalsearch.com",
+  "force_https": true,
+
+  "notify_email": "support@trademarkglobalsearch.com",
+  "mail_from": "no-reply@trademarkglobalsearch.com",
+  "smtp": {
+    "host": "",
+    "port": 587,
+    "secure": false,
+    "user": "",
+    "pass": ""
+  },
+
+  "port": 3000,
+  "base_path": ""
+}
