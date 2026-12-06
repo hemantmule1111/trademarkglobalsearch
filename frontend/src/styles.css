@@ -156,7 +156,9 @@ p { margin: 0 0 1em; }
 }
 @media (max-width: 920px) {
   .burger { display: block; }
-  .nav { position: fixed; inset: var(--header-h) 0 0; background: #fff; flex-direction: column; align-items: stretch; padding: 20px var(--gutter) 40px; gap: 20px; overflow-y: auto; transform: translateX(100%); transition: transform 0.35s var(--ease); visibility: hidden; }
+  /* backdrop-filter would make the header the containing block of the fixed menu, squeezing it to the header's height */
+  .site-header.is-solid { backdrop-filter: none; -webkit-backdrop-filter: none; background: #fff; }
+  .nav { position: fixed; inset: var(--header-h) 0 0; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); background: #fff; flex-direction: column; align-items: stretch; padding: 20px var(--gutter) 40px; gap: 20px; overflow-y: auto; transform: translateX(100%); transition: transform 0.35s var(--ease); visibility: hidden; }
   .nav.is-open { transform: none; visibility: visible; }
   .nav > ul { flex-direction: column; gap: 0; }
   .nav > ul > li > a, .is-clear .nav > ul > li > a { color: var(--navy-900); font-family: var(--font-display); font-size: 1.5rem; font-weight: 500; padding: 14px 0; border-radius: 0; border-bottom: 1px solid var(--line); background: none !important; }
@@ -456,8 +458,9 @@ p { margin: 0 0 1em; }
 .field input, .field select, .field textarea { font: inherit; color: var(--ink); width: 100%; padding: 12px 14px; border: 1px solid #d6d0c2; border-radius: 10px; background: #fff; transition: border-color 0.2s, box-shadow 0.2s; }
 .field textarea { resize: vertical; min-height: 120px; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--navy-700); box-shadow: 0 0 0 4px rgba(31, 78, 156, 0.12); }
-.field.has-err input, .field.has-err textarea { border-color: var(--err); }
-.field__err { color: var(--err); font-size: 0.82rem; }
+.field.has-err input, .field.has-err textarea { border-color: var(--err); border-width: 2px; background: #fff6f5; box-shadow: 0 0 0 3px rgba(179, 38, 30, 0.12); }
+.field.has-err > span { color: var(--err); }
+.field__err { color: var(--err); font-size: 0.86rem; font-weight: 600; }
 .form__error { color: var(--err); background: #fdecea; padding: 10px 14px; border-radius: 10px; margin: 0; }
 .form__fine { font-size: 0.8rem; color: var(--muted); margin: 0; }
 .form .btn { justify-self: start; }

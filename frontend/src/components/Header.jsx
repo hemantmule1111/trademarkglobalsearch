@@ -41,7 +41,8 @@ export function LangToggle({ className = '' }) {
 export default function Header() {
   const { settings, pages } = useContent();
   const nav = navFor(pages);
-  const { pathname } = useLocation();
+  // Static hosting serves pages as /about/ (folder + index.html); compare paths without the trailing slash.
+  const pathname = useLocation().pathname.replace(/(.)\/+$/, '$1');
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const overHero = pathname === '/';
