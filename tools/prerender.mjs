@@ -27,6 +27,8 @@ const server = createRequire(import.meta.url)(path.join(NODE_PKG, 'app.js'));
 fs.mkdirSync(OUT, { recursive: true });
 for (const e of fs.readdirSync(OUT)) fs.rmSync(path.join(OUT, e), { recursive: true, force: true });
 fs.cpSync(path.join(NODE_PKG, 'public'), OUT, { recursive: true });
+// Simple PHP enquiry handler (api/contact.php): used when the host runs PHP; otherwise the site falls back to Web3Forms.
+fs.cpSync(path.join(ROOT, 'backend-static'), OUT, { recursive: true });
 
 // Award images are served by api/award.php on Node/PHP. Here there is no backend, so they become plain files
 // in /awards/ — only when named awards are published (settings.showNamedAwards), exactly like award.php.

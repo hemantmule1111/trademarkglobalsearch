@@ -27,11 +27,12 @@ async function request(url, { method = 'GET', body, csrf, form } = {}) {
 
 /**
  * E-mails an enquiry to the team without a form backend (static hosting):
- *  - Web3Forms (https://web3forms.com) when relay.web3formsKey is set. The key belongs to support@ and is public by design.
+ *  - Web3Forms (https://web3forms.com) when relay.web3formsKeys has keys: each key belongs to one recipient (support@ first) and is public by design.
+ *    With several keys the enquiry goes to every recipient; it counts as sent when at least one accepts it.
  *  - otherwise FormSubmit (https://formsubmit.co), which needs a one-time activation click by the recipient.
  * Gives up after 20 seconds, so visitors are never left waiting.
  */
-async function relayContact(body, relay) {
+async function relayOne(body, relay) {
   if (body.website) return { ok: true }; // honeypot: bots fill the hidden field
   const zh = body.lang === 'zh';
   const fields = {
@@ -42,9 +43,10 @@ async function relayContact(body, relay) {
   const payload = Object.fromEntries(Object.entries(fields).filter(([, v]) => v && String(v).trim()));
   const subject = `New website inquiry${zh ? ' (中文)' : ''}${body.mark ? ` — mark "${body.mark}"` : ''} from ${body.name}`;
   let url;
-  if (relay.web3formsKey) {
+  const key = (relay.web3formsKeys || [])[0];
+  if (key) {
     url = 'https://api.web3forms.com/submit';
-    Object.assign(payload, { access_key: relay.web3formsKey, subject, from_name: 'TMSG website', replyto: body.email });
+    Object.assign(payload, { access_key: key, subject, from_name: 'TMSG website', replyto: body.email });
   } else {
     url = `https://formsubmit.co/ajax/${encodeURIComponent(relay.to)}`;
     Object.assign(payload, { _subject: subject, _replyto: body.email, _template: 'table', _captcha: 'false' });
@@ -73,12 +75,21 @@ async function relayContact(body, relay) {
   return { ok: true };
 }
 
+async function relayContact(body, relay) {
+  const keys = (relay.web3formsKeys || []).filter(Boolean);
+  if (keys.length < 2) return relayOne(body, { ...relay, web3formsKeys: keys });
+  const results = await Promise.allSettled(keys.map((k) => relayOne(body, { ...relay, web3formsKeys: [k] })));
+  const sent = results.find((r) => r.status === 'fulfilled');
+  if (sent) return sent.value;
+  throw results[0].reason;
+}
+
 export const api = {
   // Static hosting without a backend: fall back to the content.json snapshot shipped with the build.
   content: () => request('api/content.php').catch((e) => (e.status === 403 || e.status === 405 ? Promise.reject(e) : request('content.json').catch(() => Promise.reject(e)))),
   // Server-side form handler (Node.js/PHP) when the host has one; on static hosting (404/405) the enquiry is
   // e-mailed through the FormSubmit relay instead.
   contact: (body, relay) => request('api/contact.php', { method: 'POST', body })
-    .catch((e) => (relay && [404, 405, 501].includes(e.status) ? relayContact(body, relay) : Promise.reject(e))),
+    .catch((e) => (relay && [404, 405, 501, 502, 503].includes(e.status) ? relayContact(body, relay) : Promise.reject(e))),
   admin: (action, opts = {}) => request(`api/admin.php?action=${action}`, opts),
 };
