@@ -101,9 +101,10 @@
     ],
     "searchIndexing": false,
     "showNamedAwards": true,
-    "privacyNote": "We use the details you submit in this form (name, contact details, company, service of interest and message), together with your IP address for spam prevention, only to respond to your inquiry. Submissions are e-mailed to our team at support@trademarkglobalsearch.com through our form-delivery provider, Web3Forms.",
-    "privacyNote_zh": "您通过本表单提交的信息（姓名、联系方式、公司、咨询服务及留言）以及用于防范垃圾信息的IP地址，仅用于回复您的咨询。提交内容将通过我们的表单递送服务商 Web3Forms 以电子邮件形式发送至我们的团队邮箱 support@trademarkglobalsearch.com。",
-    "web3formsKey": "5773e90d-6fe4-4c34-9d0b-183e68bea347"
+    "privacyNote": "We use the details you submit in this form (name, contact details, company, service of interest and message), together with your IP address for spam prevention, only to respond to your inquiry. Submissions are e-mailed to our team at support@trademarkglobalsearch.com by our web server or, if it is unavailable, through our form-delivery provider Web3Forms.",
+    "privacyNote_zh": "您通过本表单提交的信息（姓名、联系方式、公司、咨询服务及留言）以及用于防范垃圾信息的IP地址，仅用于回复您的咨询。提交内容将由本网站服务器以电子邮件形式发送至我们的团队邮箱 support@trademarkglobalsearch.com；如服务器暂不可用，则通过我们的表单递送服务商 Web3Forms 发送。",
+    "web3formsKey": "5773e90d-6fe4-4c34-9d0b-183e68bea347",
+    "web3formsExtraKeys": []
   },
   "categories": [
     {

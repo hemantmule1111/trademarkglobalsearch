@@ -118,7 +118,8 @@ export function InquiryForm() {
     const relay = {
       to: settings.email || 'support@trademarkglobalsearch.com',
       page: window.location.href,
-      web3formsKey: settings.web3formsKey || '', // set in content settings (see tools/i18n/apply-static-2026-12-06.mjs)
+      // One Web3Forms key per recipient, set in content settings (see tools/i18n/apply-static-2026-12-06.mjs).
+      web3formsKeys: [settings.web3formsKey, ...(settings.web3formsExtraKeys || [])].filter(Boolean),
       failMsg: t(
         `Sorry, your message could not be sent. Please e-mail us at ${settings.email} or call ${settings.phone}.`,
         `抱歉，留言未能发送。请发送电子邮件至 ${settings.email} 或致电 ${settings.phone}。`
